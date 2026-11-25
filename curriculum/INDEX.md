@@ -32,6 +32,6 @@ A: 240 ч; B: 120 ч; всего 360 ч. Каждый из 45 недельных
 
 Ссылки на темы программы ведут к записям syllabus. Связи prerequisites задают последовательность зависимостей модулей и тем.
 
-Подготовленные материалы: [шесть уроков Networking](A-M02-networking/SYLLABUS.md#a-m02-s01), [две офлайн-модели labs](../labs/README.md), [банки интервью и восемь подробных примеров](../interviews/README.md). A-M02 зависит от A-M01; полнотекстовых уроков A-M01 и проверенной Linux-среды пока нет.
+Отдельный личный трек NET-01…NET-20 и его фактический статус: [NET-ROADMAP v2.0](01-networking/README.md) · [PROGRESS](../PROGRESS.md); его прохождение не засчитывает формальные критерии A-M02. Подготовленные материалы: [шесть уроков Networking](A-M02-networking/SYLLABUS.md#a-m02-s01), [две офлайн-модели labs](../labs/README.md), [банки интервью и восемь подробных примеров](../interviews/README.md). A-M02 зависит от A-M01; полнотекстовых уроков A-M01 и проверенной Linux-среды пока нет.
 
 Навигация: [ROADMAP](../ROADMAP.md) · [PROGRESS](../PROGRESS.md) · [аудит программы](../docs/curriculum-review.md) · [глубина программы](../docs/learning-scope.md) · [бюджет времени](../docs/time-budget.md).

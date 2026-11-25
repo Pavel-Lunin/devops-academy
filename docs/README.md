@@ -17,3 +17,5 @@
 [Проверка второй партии Networking](networking-next-review.md) — этап 07, IPv4/CIDR и маршруты в памяти.
 
 [Ревизия качества 2026-10-18](quality-audit-2026-10-18.md) — этап 08: замечания critical/important/nice to have, источники, выборка трёх уроков и влияние на сроки; без автоматической переработки курса.
+
+[NET-ROADMAP v2.0](../curriculum/01-networking/README.md) — самостоятельный порядок NET-01…NET-20; отметки ведутся в [PROGRESS](../PROGRESS.md) отдельно от формального syllabus A-M02.
