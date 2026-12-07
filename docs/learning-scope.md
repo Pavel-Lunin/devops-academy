@@ -14,7 +14,7 @@
 | Область | A: обязательная часть | B: расширение | За пределами обязательного пути |
 |---|---|---|---|
 | Linux | J0: FHS, inode/links, права, users/groups/sudo, процессы/signals, systemd/journald, apt/SSH, Bash, storage/ресурсы; J1: ACL/timers | M: применение в recovery/интеграции | O: kernel development, deep tuning, HA storage |
-| Сети/защита | J0: назначение Ethernet/MAC/ARP, IPv4/CIDR, gateway/routing, основы NAT/DHCP, TCP/UDP/ports, DNS, HTTP/TLS/proxy/firewall и самостоятельная диагностика обычного сбоя в учебной Linux-среде. J1: VLAN/access/trunk и диагностика членства на простой схеме | M: самостоятельная диагностика workload, Service/DNS/NetworkPolicy в доступной учебной среде; разбор cloud-маршрутов и политик на схеме; выбор точки захвата и разбор обезличенного примера tcpdump | O: BGP/STP/MPLS, Cisco lab, конфигурация VLAN как универсальное требование, корпоративный PKI |
+| Сети/защита | J0: Ethernet/MAC/ARP, IPv4/CIDR, gateway/routing/NAT/DHCP, TCP/UDP/ports, DNS, HTTP/TLS/proxy/firewall и диагностика | M: сетевые границы workload/cloud и инциденты | O: BGP/STP/MPLS, Cisco lab, корпоративный PKI |
 | Приложение | J0: JSON/YAML/config, health/ready/version, 12-Factor основы; J1: graceful shutdown/SQL/migrations обзор | M: связь наблюдений и совместимость восстановления | O: полноценный backend, auth/billing/microservices |
 | Контейнеры | J0: layers/cache/multi-stage, Compose, volumes/networks, lifecycle/logs/digest; J1: runtime/изоляция/ARM64/scan | M: происхождение артефакта и интеграция | O: собственный runtime, контейнер вручную |
 | PostgreSQL | J1: table/SELECT/transaction и schema; J0: отдельный синтетический dump/restore с проверкой | M: согласованность/время восстановления и rollback совместимость | O: DBA performance, HA replication/PITR production |
@@ -25,7 +25,7 @@
 | Cloud/Terraform | J1: один provider как модель VM/network/IAM, HCL/init/plan/state и локальный lifecycle | M: modules/environments/drift/locking, проект remote state и IAM/network | O: Terragrunt глубоко, несколько облаков, реальные платные ресурсы без отдельного задания |
 | Reliability/platform | J0: incident/runbook, безопасный recovery и проверка backup; без SLO-платформы | M: RPO/RTO, инциденты, SLI/SLO; J1: DORA/platform overview | O: Backstage, собственная IDP, MLOps, production ownership «за курс» |
 
-У каждой строки микрозанятия в syllabus указан конкретный уровень. A не зависит от прохождения Helm/Argo/Vault/SLI-SLO: эти темы находятся в B. Наличие обзорного термина в A не означает обязанность развернуть расширение. Уточнение сетевой глубины, примеры вакансий и границы доказательств — в [ревью сетей](networking-market-review-2026-12-06.md). Урок NET и формальный A-M02 остаются разными треками.
+У каждой строки микрозанятия в syllabus указан конкретный уровень. A не зависит от прохождения Helm/Argo/Vault/SLI-SLO: эти темы находятся в B. Наличие обзорного термина в A не означает обязанность развернуть расширение.
 
 ## Практические границы бесплатного маршрута
 
