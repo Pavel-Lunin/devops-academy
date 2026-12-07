@@ -6,18 +6,13 @@
 
 ## Как проходит занятие
 
-1. За 3–5 минут — 1–2 вопроса без подсказок на prerequisites. При пробеле сначала закрыть его коротким объяснением.
-2. Первым идёт видео. Перед занятием проверить доступную расшифровку, реальное содержание и требуемые знания. Указывать конкретное видео и только подтверждённые таймкоды; если ролик слишком сложный или расшифровка недоступна, отметить это и выбрать понятный материал. Таймкоды пока не подтверждены.
-3. Затем читать только перечисленные точные фрагменты СДСМ или документации.
-4. Практиковаться в изолированной Debian VM. Не менять сеть, маршруты или firewall основного Mac. Для диагностики допускается команда с коротким объяснением; синтетические наблюдения не выдавать за выполненную Linux-практику.
-5. После практики — 3–5 вопросов мини-интервью по одному, без подсказок до самостоятельного ответа.
-6. Сохранить Markdown-конспект для Obsidian, зафиксировать прогресс и назначить повторения D+7/D+30 от фактической даты завершения занятия. Даты и затраченное время записывать только после занятия.
+Рабочая проблема и объяснение → проверенное видео → статья → вопросы по материалам → практика → мини-собеседование → конспект и прогресс. Подробный порядок, обратная связь и повторения — в [методике](../../docs/learning-methodology.md). Схему и реальную практику в изолированной Debian VM записывать отдельно; сеть Mac не менять.
 
 Изучение темы не означает самостоятельное владение навыком. Различать: просмотр/знакомство, самостоятельное объяснение, практику в среде и независимую проверку.
 
 ## Порядок прохождения
 
-Пройденные NET-01–06 сохранены. NET-08 пройден частично и будет завершён после маршрутизации. NET-10 пройден с обязательным повторением; следующий урок — NET-08.
+Пройденные NET-01–06 сохранены, NET-10 пройден с обязательным повторением. NET-08 частично пройден; его оставшуюся самостоятельную проверку можно совместить с вводным вопросом NET-09, не засчитывая ответ заранее. Подробности — в [прогрессе](../../PROGRESS.md).
 
 **Обязательный хвост:** NET-10 → NET-08 → NET-09 → NET-11 → NET-14 → NET-13 → NET-12 → NET-16 → NET-15.1 → NET-15.2 → NET-15.3 → NET-15.4 → NET-17 → NET-19 → NET-20.
 
@@ -35,7 +30,7 @@ NET-07 (Cisco CLI) — факультативно после NET-08/09/10 по �
 - **Проверяемый результат:** объяснить роль host, интерфейса, switch/router, основные уровни и путь данных без механического перечисления OSI.
 - **Граница:** обзор TCP/IP; без разбора заголовков и преждевременной детализации TCP, UDP, портов, DNS и TLS.
 - **Практика/диагностика:** ранее сохранённая заметка [NET-01 — теория](../A-M02-networking/notes/NET-01-theory.md); пять вопросов мини-интервью уже разобраны. Повторное полное занятие не назначать, при необходимости — короткая проверка пробела.
-- **Материалы:** [СДСМ — OSI](https://linkmeup.gitbook.io/sdsm/2.-switching/00-teoriya/04-osi), вступление и схема Ethernet-кадра; остановиться до абзаца «Третий уровень — сетевой». Видео v1 — [Network Education: основы сетей](https://networkeducation.ru/video/view/cisco-icnd1-3-0/networking/), кандидат; перед повторным использованием проверить расшифровку и уровень.
+- **Материалы:** [СДСМ — OSI](https://linkmeup.gitbook.io/sdsm/2.-switching/00-teoriya/04-osi), вступление и схема Ethernet-кадра; остановиться до абзаца «Третий уровень — сетевой». Видео v1 — [Network Education: основы сетей](https://networkeducation.ru/video/view/cisco-icnd1-3-0/networking/), кандидат; перед повторным использованием проверить содержание и уровень.
 
 #### NET-02 — IPv4, public/private IP, loopback
 
@@ -64,7 +59,7 @@ NET-07 (Cisco CLI) — факультативно после NET-08/09/10 по �
 #### NET-05 — Ethernet, MAC, коммутация
 
 - **Prerequisites:** NET-01.
-- **Проверяемый результат:** различать MAC learning и ARP, broadcast и multicast, unknown-unicast flooding.
+- **Проверяемый результат:** объяснять ARP и роль MAC-таблицы как разные механизмы, различать broadcast и unicast; узнавать multicast и unknown-unicast flooding на простом примере.
 - **Граница:** базовое обучение MAC-таблице коммутатора; без STP, VLAN-конфигурации и CCNA.
 - **Практика/диагностика:** завершён в формате экспресс-проверки; путаница между MAC learning, ARP, broadcast, multicast и unknown-unicast flooding была разобрана. Полноценное повторное занятие не назначать без выявленного пробела.
 - **Материалы:** [СДСМ — OSI](https://linkmeup.gitbook.io/sdsm/2.-switching/00-teoriya/04-osi), только раздел о канальном уровне/Ethernet-кадре и MAC learning; остановиться до L3/L4. Видео v1 — [Cisco: применение коммутатора](https://www.youtube.com/watch?v=jVe4jeS6mNM), кандидат; проверить, не требует ли лишней Cisco-специфики.
@@ -72,10 +67,10 @@ NET-07 (Cisco CLI) — факультативно после NET-08/09/10 по �
 #### NET-06 — ARP и таблица соседей Linux
 
 - **Prerequisites:** NET-02/03/05; различать IPv4, локальную сеть и MAC.
-- **Проверяемый результат:** читать ip neigh, объяснить ARP и состояния NUD, отделять таблицу соседей от маршрутов, различать link, доступность соседа и ответ ICMP.
+- **Проверяемый результат:** читать ip neigh, объяснить ARP, основные состояния REACHABLE/STALE/FAILED и их ограничения; отделять таблицу соседей от маршрутов, различать link, доступность соседа и ответ ICMP. Полный автомат NUD — дополнительная глубина.
 - **Граница:** IPv4 ARP и базовые состояния NUD. Подробные ICMP и TTL — NET-11.
-- **Практика/диагностика:** урок завершён. В переписке зафиксирована Debian-практика: 10.0.2.15/24, enp0s8, gateway 10.0.2.2; использовались ip route, ip neigh, ip link и ping; наблюдался переход DELAY → REACHABLE; ping шлюза — 3/3, 0% потерь. Все пять вопросов мини-интервью разобраны, часть ответов потребовала уточнений. После NET-10 дополнительно закрепить последовательность ip link/addr/route/neigh, NUD, ARP vs ICMP/TTL и routing vs ARP; не считать все пункты освоенными без самостоятельной проверки.
-- **Материалы:** [RFC 826 §The Problem, Packet Generation/Reception](https://www.rfc-editor.org/rfc/rfc826.html), короткий фрагмент D06; базовый механизм. Видео v1 — [Network Education: ARP](https://networkeducation.ru/video/view/cisco-icnd1-3-0/arp/), проверить расшифровку.
+- **Практика/диагностика:** урок завершён. В переписке зафиксирована Debian-практика: 10.0.2.15/24, enp0s8, gateway 10.0.2.2; использовались ip route, ip neigh, ip link и ping; наблюдался переход DELAY → REACHABLE; ping шлюза — 3/3, 0% потерь. Все пять вопросов мини-интервью разобраны, часть ответов потребовала уточнений. После NET-10 дополнительно закрепить последовательность ip link/addr/route/neigh, основные состояния соседа, ARP vs ICMP/TTL и routing vs ARP; не считать все пункты освоенными без самостоятельной проверки.
+- **Материалы:** [RFC 826 §The Problem, Packet Generation/Reception](https://www.rfc-editor.org/rfc/rfc826.html), короткий фрагмент D06; базовый механизм. Видео v1 — [Network Education: ARP](https://networkeducation.ru/video/view/cisco-icnd1-3-0/arp/), проверить содержание.
 
 ### Блок 2. Маршрутизация
 
@@ -94,8 +89,8 @@ NET-07 (Cisco CLI) — факультативно после NET-08/09/10 по �
 - **Prerequisites:** NET-05/06 и NET-10; маршрутизация между IP-сетями уже изучена до inter-VLAN.
 - **Проверяемый результат:** объяснить broadcast domain, VLAN ID, access-порт, отличить VLAN от IP-подсети и диагностировать ошибочное членство VLAN.
 - **Граница:** сначала L2 VLAN и access; inter-VLAN routing — после NET-10. Trunk для базового VLAN не требуется и изучается в NET-09. Firewall упомянуть как отдельную политику доступа, без правил настройки.
-- **Статус/практика:** частично пройдено: разобраны VLAN vs IP subnet, broadcast, access, знакомство с trunk, концепция inter-VLAN routing/firewall и ошибка VLAN; видео оказалось сложным. Полноценная практика и независимая итоговая проверка не завершены. Повторить объяснение с начала зависимых частей и провести lab в изоляции.
-- **Материалы:** [СДСМ — VLAN](https://linkmeup.gitbook.io/sdsm/2.-switching/00-teoriya/06-vlan), начальное объяснение и подраздел Access port; остановиться перед Trunk. [СДСМ — access-порты](https://linkmeup.gitbook.io/sdsm/2.-switching/00-praktika/01-porty-dostupa-access), только смысл режима access, без Cisco-команд и межвланного кейса. Cisco-видео v1 не переиспользовать автоматически: его уровень оказался сложным; подобрать более понятное видео и проверить расшифровку.
+- **Статус/практика:** частично пройдено: видео, статьи, практика с командами наставника и интервью проведены; [конспект](notes/NET-08.md). Не повторять их целиком. Новый независимый случай и очистка стенда не подтверждены; понять и объяснить принадлежность портов можно по предоставленным наблюдениям без команд физического коммутатора.
+- **Материалы:** [СДСМ — VLAN](https://linkmeup.gitbook.io/sdsm/2.-switching/00-teoriya/06-vlan), начальное объяснение и подраздел Access port; остановиться перед Trunk. [СДСМ — access-порты](https://linkmeup.gitbook.io/sdsm/2.-switching/00-praktika/01-porty-dostupa-access), только смысл режима access, без Cisco-команд и межвланного кейса. Cisco-видео v1 не переиспользовать автоматически: его уровень оказался сложным; подобрать более понятное видео и проверить содержание.
 
 #### NET-09 — Trunk и IEEE 802.1Q
 
@@ -103,7 +98,7 @@ NET-07 (Cisco CLI) — факультативно после NET-08/09/10 по �
 - **Проверяемый результат:** объяснить tagged/untagged кадры, 802.1Q tag и как несколько VLAN проходят по trunk; найти отсутствующий VLAN по заданным наблюдениям.
 - **Граница:** обзор и базовая диагностика; без native-VLAN security, STP и глубокой Cisco CLI.
 - **Практика/диагностика:** изолированная схема двух коммутаторов и двух VLAN; сравнить access link и trunk на синтетическом выводе. Настраивать только отдельный учебный стенд, не сеть Mac.
-- **Материалы:** [СДСМ — VLAN](https://linkmeup.gitbook.io/sdsm/2.-switching/00-teoriya/06-vlan), только разделы Trunk и 802.1Q; [СДСМ — trunk-порты](https://linkmeup.gitbook.io/sdsm/2.-switching/00-praktika/02-trankovye-porty-trunk), только tagged/untagged и перенос нескольких VLAN; Cisco-команды пропустить. Видео v1 — [Cisco: магистральные порты](https://www.youtube.com/watch?v=9nGYgiKZgls), проверить предпосылки и расшифровку.
+- **Материалы:** [СДСМ — VLAN](https://linkmeup.gitbook.io/sdsm/2.-switching/00-teoriya/06-vlan), только разделы Trunk и 802.1Q; [СДСМ — trunk-порты](https://linkmeup.gitbook.io/sdsm/2.-switching/00-praktika/02-trankovye-porty-trunk), только tagged/untagged и перенос нескольких VLAN; Cisco-команды пропустить. Видео v1 — [Cisco: магистральные порты](https://www.youtube.com/watch?v=9nGYgiKZgls), проверить предпосылки и содержание.
 
 #### NET-07 — Cisco CLI — факультативно
 
@@ -130,7 +125,7 @@ NET-07 (Cisco CLI) — факультативно после NET-08/09/10 по �
 - **Проверяемый результат:** различать TCP/UDP, порт/сокет, client/listener; объяснить SYN/SYN-ACK/ACK, FIN/RST, retransmission, timeout и refused.
 - **Граница:** практическая диагностика приложения; без тонкой настройки congestion control и анализа полного packet capture.
 - **Практика/диагностика:** ss, nc и короткий tcpdump в Debian VM; сравнить слушающий порт, отказ и отсутствие ответа. Соблюдать безопасную loopback/изолированную конфигурацию.
-- **Материалы:** [RFC 9293 §§3.1, 3.5, 3.8](https://www.rfc-editor.org/rfc/rfc9293); [Debian man ss](https://manpages.debian.org/bookworm/iproute2/ss.8.en.html). Видео v1 — [Network Education: TCP](https://networkeducation.ru/video/view/cisco-icnd1-3-0/tcp/) и [UDP](https://networkeducation.ru/video/view/cisco-icnd1-3-0/udp/), проверить расшифровку каждого.
+- **Материалы:** [RFC 9293 §§3.1, 3.5, 3.8](https://www.rfc-editor.org/rfc/rfc9293); [Debian man ss](https://manpages.debian.org/bookworm/iproute2/ss.8.en.html). Видео v1 — [Network Education: TCP](https://networkeducation.ru/video/view/cisco-icnd1-3-0/tcp/) и [UDP](https://networkeducation.ru/video/view/cisco-icnd1-3-0/udp/), проверить содержание каждого.
 
 ### Блок 6. Сетевая инфраструктура
 
@@ -140,7 +135,7 @@ NET-07 (Cisco CLI) — факультативно после NET-08/09/10 по �
 - **Проверяемый результат:** описать DORA, аренду и назначение адреса, маски, шлюза и DNS-параметра; узнавать UDP 67/68.
 - **Граница:** DNS-сервер объяснить только как выданную настройку; понимание DNS не требуется до NET-12. Без DHCP relay и промышленной настройки.
 - **Практика/диагностика:** разобрать DORA по учебному trace/синтетическим логам; обнаружить отсутствующий Offer или неверно выданный gateway. Не запускать DHCP в сети Mac.
-- **Материалы:** [RFC 2131 §3.1, Figure 3](https://www.rfc-editor.org/rfc/rfc2131.html#section-3.1), DORA и аренда; [Network Education: DHCP](https://networkeducation.ru/video/view/cisco-icnd1-3-0/dhcp/), кандидат — проверить расшифровку и уровень.
+- **Материалы:** [RFC 2131 §3.1, Figure 3](https://www.rfc-editor.org/rfc/rfc2131.html#section-3.1), DORA и аренда; [Network Education: DHCP](https://networkeducation.ru/video/view/cisco-icnd1-3-0/dhcp/), кандидат — проверить содержание и уровень.
 
 #### NET-12 — DNS
 
@@ -148,7 +143,7 @@ NET-07 (Cisco CLI) — факультативно после NET-08/09/10 по �
 - **Проверяемый результат:** пройти resolver/root/TLD/authoritative цепочку, читать A/AAAA/CNAME, объяснить TTL/cache и различать resolver и authoritative server.
 - **Граница:** MX/TXT — краткое знакомство; IPv6 — понятие AAAA и dual-stack на обзорном уровне, без subnetting/route практики.
 - **Практика/диагностика:** dig, nslookup, getent и чтение resolv.conf в Debian VM; сравнить кешированный и новый ответ на учебном имени. Не выдавать отсутствие ping за DNS-сбой.
-- **Материалы:** [RFC 1034 §§3–5](https://www.rfc-editor.org/rfc/rfc1034), пространство имён, серверы и resolver; [Debian man dig](https://manpages.debian.org/bookworm/dnsutils/dig.1.en.html). Видео v1 — [Андрей Созыкин: DNS](https://youtu.be/I4QWeWH-D8o), проверить расшифровку.
+- **Материалы:** [RFC 1034 §§3–5](https://www.rfc-editor.org/rfc/rfc1034), пространство имён, серверы и resolver; [Debian man dig](https://manpages.debian.org/bookworm/dnsutils/dig.1.en.html). Видео v1 — [Андрей Созыкин: DNS](https://youtu.be/I4QWeWH-D8o), проверить содержание.
 
 #### NET-16 — NAT/PAT
 
@@ -166,7 +161,7 @@ NET-07 (Cisco CLI) — факультативно после NET-08/09/10 по �
 - **Проверяемый результат:** читать request/response, метод, заголовок и статус; понимать, что HTTP следует поверх транспорта.
 - **Граница:** HTTP/1.1 как основа, без спецификаций браузера и внутренностей HTTP/2/3.
 - **Практика/диагностика:** curl к локальному учебному endpoint; отличить DNS, connection и HTTP status.
-- **Материалы:** [MDN — HTTP overview](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview), Components и HTTP flow. Видео для занятия подобрать и проверить по расшифровке; подтверждённых таймкодов нет.
+- **Материалы:** [MDN — HTTP overview](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview), Components и HTTP flow. Видео для занятия подобрать и проверить по расшифровке или просмотру; подтверждённых таймкодов нет.
 
 #### NET-15.2 — TLS
 
@@ -182,7 +177,7 @@ NET-07 (Cisco CLI) — факультативно после NET-08/09/10 по �
 - **Проверяемый результат:** локализовать сбой по этапам DNS → маршрут/firewall/NAT → TCP → TLS → HTTP и объяснить, что подтверждает каждая команда.
 - **Граница:** HTTPS — HTTP через TLS; DNS разрешает имя, но не является обязательным транзитным узлом пользовательских данных.
 - **Практика/диагностика:** curl -v и openssl s_client на разрешённом учебном endpoint; сценарии DNS, timeout, refused, certificate error и HTTP status. Не делать вывод по одной команде.
-- **Материалы:** [MDN — HTTP overview](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview), HTTP flow; [RFC 8446 §§1–2](https://www.rfc-editor.org/rfc/rfc8446), TLS обзор. Подобрать одно короткое видео с проверенной расшифровкой.
+- **Материалы:** [MDN — HTTP overview](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview), HTTP flow; [RFC 8446 §§1–2](https://www.rfc-editor.org/rfc/rfc8446), TLS обзор. Подобрать одно короткое видео с проверенным содержанием.
 
 #### NET-15.4 — Forward/reverse proxy, Nginx, load balancer
 
@@ -208,7 +203,7 @@ NET-07 (Cisco CLI) — факультативно после NET-08/09/10 по �
 - **Проверяемый результат:** объяснить туннель, виртуальный интерфейс, защищённый канал и причины, почему VPN connected не гарантирует доступ к нужной подсети.
 - **Граница:** обзор WireGuard, OpenVPN, IPsec; без настройки туннеля, криптографии, GRE/IPsec и сложного MTU.
 - **Практика/диагностика:** нарисовать путь внутреннего пакета и внешней оболочки; найти неверный route/firewall в схеме. Не подключаться к рабочей VPN и не менять сетевые маршруты Mac.
-- **Материалы:** [WireGuard: Concepts](https://www.wireguard.com/#conceptual-overview), обзор; [СДСМ — введение в VPN](https://linkmeup.gitbook.io/sdsm/7.-vpn/0.-vvedenie), только основные понятия. Видео v1 — IPsec, кандидат слишком глубокий для обязательного просмотра; подобрать более простой ролик и проверить расшифровку.
+- **Материалы:** [WireGuard: Concepts](https://www.wireguard.com/#conceptual-overview), обзор; [СДСМ — введение в VPN](https://linkmeup.gitbook.io/sdsm/7.-vpn/0.-vvedenie), только основные понятия. Видео v1 — IPsec, кандидат слишком глубокий для обязательного просмотра; подобрать более простой ролик и проверить содержание.
 
 #### NET-18 — OSPF — факультативно
 

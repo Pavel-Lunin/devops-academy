@@ -14,7 +14,7 @@
 | Область | A: обязательная часть | B: расширение | За пределами обязательного пути |
 |---|---|---|---|
 | Linux | J0: FHS, inode/links, права, users/groups/sudo, процессы/signals, systemd/journald, apt/SSH, Bash, storage/ресурсы; J1: ACL/timers | M: применение в recovery/интеграции | O: kernel development, deep tuning, HA storage |
-| Сети/защита | J0: Ethernet/MAC/ARP, IPv4/CIDR, gateway/routing/NAT/DHCP, TCP/UDP/ports, DNS, HTTP/TLS/proxy/firewall и диагностика | M: сетевые границы workload/cloud и инциденты | O: BGP/STP/MPLS, Cisco lab, корпоративный PKI |
+| Сети/защита | J0: роль Ethernet/MAC/ARP, IPv4/CIDR, gateway/routing/NAT/DHCP, TCP/UDP/ports, DNS, HTTP/TLS/proxy/firewall и диагностика обычной неисправности; J1: VLAN/access/trunk на простом примере | M: сетевые границы workload/cloud и инциденты | O: BGP/STP/MPLS, Cisco lab, глубокая настройка коммутаторов, корпоративный PKI |
 | Приложение | J0: JSON/YAML/config, health/ready/version, 12-Factor основы; J1: graceful shutdown/SQL/migrations обзор | M: связь наблюдений и совместимость восстановления | O: полноценный backend, auth/billing/microservices |
 | Контейнеры | J0: layers/cache/multi-stage, Compose, volumes/networks, lifecycle/logs/digest; J1: runtime/изоляция/ARM64/scan | M: происхождение артефакта и интеграция | O: собственный runtime, контейнер вручную |
 | PostgreSQL | J1: table/SELECT/transaction и schema; J0: отдельный синтетический dump/restore с проверкой | M: согласованность/время восстановления и rollback совместимость | O: DBA performance, HA replication/PITR production |
@@ -26,6 +26,17 @@
 | Reliability/platform | J0: incident/runbook, безопасный recovery и проверка backup; без SLO-платформы | M: RPO/RTO, инциденты, SLI/SLO; J1: DORA/platform overview | O: Backstage, собственная IDP, MLOps, production ownership «за курс» |
 
 У каждой строки микрозанятия в syllabus указан конкретный уровень. A не зависит от прохождения Helm/Argo/Vault/SLI-SLO: эти темы находятся в B. Наличие обзорного термина в A не означает обязанность развернуть расширение.
+
+## Ориентир на Junior DevOps
+
+DevOps и системное администрирование пересекаются: для работы с приложениями нужны Linux, процессы, права, логи, SSH, сеть и безопасное восстановление. DevOps-задачи также часто связаны с доставкой приложений, автоматизацией, CI/CD, контейнерами, наблюдаемостью и взаимодействием с разработчиками. Системный администратор может заниматься автоматизацией и облаками; границы зависят от компании. Глубокие Cisco CLI, корпоративные Windows/AD и администрирование хранилищ изучаются только при необходимости роли, а не как обязательная специализация этой программы.
+
+Ориентир A — уметь диагностировать учебный Linux-сервис и сеть, собрать и запустить контейнер, читать и изменять простой CI/CD-процесс, автоматизировать типовую задачу и пользоваться базовыми метриками и логами. Kubernetes, IaC и облака изучаются в объёме и порядке соответствующих модулей; конкретные инструменты работодатели выбирают по-разному. B развивает Junior+/основу Middle, не подменяя опыт промышленной эксплуатации. Международным командам может требоваться рабочий английский.
+
+Выборочная проверка вакансий **07.12.2026**, не статистика рынка и не обещание трудоустройства:
+
+- Россия/русскоязычные: [AppDepo](https://geekjob.ru/vacancy/6ab9548ee1b737446e03adb6) — 27.09.2026, архив; [Сбер](https://youngjunior.ru/devops/jobs/59805) — 04.09.2026, архив; [Raft Digital Solutions](https://unjobs.ru/vacancy/vac-tg-raftdigi-69647c83) — копия вакансии без даты, [исходная страница](https://career.habr.com/vacancies/1000169608) в архиве. Примеры различаются по стеку и требуемому опыту.
+- Международные: [SoftServe, Чили/Колумбия](https://career.softserveinc.com/uk-ua/vacancies/junior-devops-engineer-91519); [KubeNine, Индия](https://careers.kubenine.com/jobs/apply/45717409087165734804/); [AVL, Хорватия](https://jobs.avl.com/job/Zagreb-Junior-DevOps-Engineer-%28Student%29/1461443133) — студенческая стажировка. Публикация AVL — 27.11.2026, даты первых двух не указаны; условия удалённой работы и опыт различаются. Для сравнения: [Junior System Administrator](https://de.linkedin.com/jobs/view/junior-system-administrator-at-the-ninth-seat-4496941010). Доступность вакансий может измениться.
 
 ## Практические границы бесплатного маршрута
 
