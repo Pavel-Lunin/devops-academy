@@ -5,7 +5,8 @@ import json
 
 
 def layers():
-    return {"Ethernet": {"IPv4": {"TCP": {"data": "example"}}}}
+    # S01 introduces the transport role, not TCP/UDP or ports.
+    return {"Ethernet": {"IPv4": {"transport": {"data": "example"}}}}
 
 
 def subnet(value):

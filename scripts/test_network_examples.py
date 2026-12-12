@@ -5,7 +5,7 @@ from network_examples import choose_route, layers, route_example, subnet
 
 class ExamplesTests(unittest.TestCase):
     def test_encapsulation_and_independent_calls(self):
-        self.assertEqual(layers()["Ethernet"]["IPv4"]["TCP"]["data"], "example")
+        self.assertEqual(layers()["Ethernet"]["IPv4"]["transport"]["data"], "example")
         changed = layers()
         changed.clear()
         self.assertIn("Ethernet", layers())

@@ -87,6 +87,19 @@ class InterviewTests(unittest.TestCase):
     def test_empty_results_create_no_schedule(self):
         self.assertEqual(self.queue(), ([], 0, 0))
 
+    def test_personal_track_table_is_not_formal_results(self):
+        rid = self.result()
+        self.schedule([self.row(rid)])
+        path = self.root / 'interviews/review-schedule.md'
+        personal = ('## Личный трек NET\n\n'
+                    '| Тема | Основание | D+7 | Результат D+7 | D+30 | Результат D+30 |\n'
+                    '|---|---|---|---|---|---|\n'
+                    '| NET-09 | Учебные цели достигнуты | 18.12.2026 | Не проведено | 10.01.2027 | Не проведено |\n\n')
+        path.write_text(personal + path.read_text())
+        chosen, used, _ = self.queue()
+        self.assertEqual([item.qid for item in chosen], [self.qid])
+        self.assertEqual(used, 3)
+
     def test_seven_day_boundary(self):
         rid = self.result(); self.schedule([self.row(rid)])
         self.assertFalse(self.queue(date(2026,1,7))[0])

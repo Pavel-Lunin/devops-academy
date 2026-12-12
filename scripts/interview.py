@@ -179,11 +179,18 @@ def scheduled_candidates(root, questions, results, on):
     text = read_inside(path, root / 'interviews')
     candidates = []
     seen = set()
+    in_register = False
     for line in text.splitlines():
         if not line.startswith('|'):
+            if in_register:
+                break
             continue
         row = [cell.strip() for cell in line.strip('|').split('|')]
-        if row[0] == 'Базовый результат' or all(re.fullmatch(r'[:\- ]+', cell) for cell in row):
+        if row[0] == 'Базовый результат':
+            in_register = True
+            continue
+        # Personal NET progress has its own table, not formal RES/Q records.
+        if not in_register or all(re.fullmatch(r'[:\- ]+', cell) for cell in row):
             continue
         if len(row) != 8:
             raise InvalidData('Строка реестра должна содержать 8 полей')
