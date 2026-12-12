@@ -2,11 +2,11 @@
 
 **Статус программы: черновик. S01: первые три полнотекстовых урока и офлайн-lab проверены по [отчёту](../../docs/networking-review.md); реальная Linux-сеть не проверена. S02: ещё три урока и офлайн-lab проверены по [отчёту следующей партии](../../docs/networking-next-review.md). S03–S04 пока запланированы.**
 
-Самостоятельная последовательность трека NET-xx v2.0 находится в [NET-ROADMAP](../../curriculum/01-networking/README.md); фактические отметки — в [PROGRESS.md](../../PROGRESS.md). Это другой учебный трек: завершение NET-xx не засчитывает автоматически уроки, лабораторные или экзамен A-M02-Sxx-Lxx. Дополнительные записи: [NET-01 — основы сетей](notes/NET-01-theory.md), [NET-01 — диагностика Linux](notes/NET-01-linux-network-diagnostics.md) и [NET-04 — CIDR и IP-планирование](notes/NET-04-cidr-ip-planning.md).
+Самостоятельная последовательность трека NET-xx v2.1 находится в [NET-ROADMAP](../../curriculum/01-networking/README.md); фактические отметки — в [PROGRESS.md](../../PROGRESS.md). Это другой учебный трек: завершение NET-xx не засчитывает автоматически уроки, лабораторные или экзамен A-M02-Sxx-Lxx. Дополнительные записи: [NET-01 — основы сетей](notes/NET-01-theory.md), [NET-01 — диагностика Linux](notes/NET-01-linux-network-diagnostics.md) и [NET-04 — CIDR и IP-планирование](notes/NET-04-cidr-ip-planning.md).
 
 - Ступень: A; недели 3–6; глубина тем: J0.
 - Цель: Объяснить путь запроса и по слоям локализовать ошибку соединения.
-- Prerequisites: [A-M01-S01-L06](../A-M01-linux-start/SYLLABUS.md#a-m01-s01-l06) — завершён предыдущий обязательный блок; при пробеле вернуть J0.
+- Prerequisites: [A-M01-S01-L02](../A-M01-linux-start/SYLLABUS.md#a-m01-s01-l02) — пути и help; [A-M01-S01-L03](../A-M01-linux-start/SYLLABUS.md#a-m01-s01-l03) — вывод/exit status; [A-M01-S01-L05](../A-M01-linux-start/SYLLABUS.md#a-m01-s01-l05) — процесс/окружение.
 - Граница глубины: Без BGP/STP/корпоративного PKI; не менять сеть Mac.
 - Бюджет: новая теория 12 ч; интервью 4 ч; самостоятельная lab 12 ч; диагностика/заметки 4 ч; всего 32 ч.
 - Самостоятельно: обязательные J0-действия и их диагностика. J1: простой пример/знакомство; M только в B. Метки уточняются у каждого урока.
@@ -18,7 +18,7 @@
 |---|---|---|
 | [A-M02-S01 — Участники сети, уровни и Ethernet](#a-m02-s01) | 3 | 8 вопросов/сценариев; +7/+30 после фактической проверки |
 | [A-M02-S02 — IPv4, CIDR и выход из подсети](#a-m02-s02) | 4 | 8 вопросов/сценариев; +7/+30 после фактической проверки |
-| [A-M02-S03 — TCP/UDP, DNS и наблюдения](#a-m02-s03) | 5 | 8 вопросов/сценариев; +7/+30 после фактической проверки |
+| [A-M02-S03 — TCP/UDP, DHCP, DNS и наблюдения](#a-m02-s03) | 5 | 8 вопросов/сценариев; +7/+30 после фактической проверки |
 | [A-M02-S04 — HTTP/TLS, proxy и безопасность](#a-m02-s04) | 6 | 8 вопросов/сценариев; +7/+30 после фактической проверки |
 
 <a id="a-m02-s01"></a>
@@ -32,7 +32,7 @@
 
 | ID (запланировано) | Неделя | Уровень | Тема → конкретные понятия | Т, мин | Prerequisite | Junior-вопрос / диагностическая ситуация | Источники темы |
 |---|---|---|---|---|---|---|---|
-| <a id="a-m02-s01-l01"></a>[`A-M02-S01-L01`](lessons/A-M02-S01-L01-participants.md) | W03 | J0 | Участники и границы; клиент/сервер, host, interface, switch/router, LAN/WAN | 60 | [A-M01-S01-L06](../A-M01-linux-start/SYLLABUS.md#a-m01-s01-l06) | Чем интерфейс отличается от устройства? | [D05](../../resources/SOURCES.md#d05), [D06](../../resources/SOURCES.md#d06) |
+| <a id="a-m02-s01-l01"></a>[`A-M02-S01-L01`](lessons/A-M02-S01-L01-participants.md) | W03 | J0 | Участники и границы; клиент/сервер, host, interface, switch/router, LAN/WAN | 60 | [A-M01-S01-L02](../A-M01-linux-start/SYLLABUS.md#a-m01-s01-l02), [A-M01-S01-L03](../A-M01-linux-start/SYLLABUS.md#a-m01-s01-l03), [A-M01-S01-L05](../A-M01-linux-start/SYLLABUS.md#a-m01-s01-l05) | Чем интерфейс отличается от устройства? | [D05](../../resources/SOURCES.md#d05), [D06](../../resources/SOURCES.md#d06) |
 | <a id="a-m02-s01-l02"></a>[`A-M02-S01-L02`](lessons/A-M02-S01-L02-layers.md) | W03 | J0 | Модели по смыслу; OSI/TCP-IP, уровни, инкапсуляция, frame/packet | 60 | [A-M02-S01-L01](../A-M02-networking/SYLLABUS.md#a-m02-s01-l01) | Что подтверждает индикатор кабеля и чего не подтверждает? | [D05](../../resources/SOURCES.md#d05) |
 | <a id="a-m02-s01-l03"></a>[`A-M02-S01-L03`](lessons/A-M02-S01-L03-ethernet-arp.md) | W03 | J0 | Доставка в локальной сети; Ethernet, MAC, ARP, broadcast, neighbor cache | 60 | [A-M02-S01-L02](../A-M02-networking/SYLLABUS.md#a-m02-s01-l02) | Почему IP-адреса недостаточно для Ethernet-доставки? | [D05](../../resources/SOURCES.md#d05), [D06](../../resources/SOURCES.md#d06) |
 
@@ -125,9 +125,9 @@
 
 | ID (запланировано) | Неделя | Уровень | Тема → конкретные понятия | Т, мин | Prerequisite | Junior-вопрос / диагностическая ситуация | Источники темы |
 |---|---|---|---|---|---|---|---|
-| <a id="a-m02-s03-l01"></a>`A-M02-S03-L01` | W05 | J0 | TCP/UDP и порт (вводится здесь); socket, listen/connect, handshake, retransmit, timeout/refused | 60 | [A-M02-S02-L03](../A-M02-networking/SYLLABUS.md#a-m02-s02-l03) | Почему connection refused отличается от timeout? | [D07](../../resources/SOURCES.md#d07) |
+| <a id="a-m02-s03-l01"></a>`A-M02-S03-L01` | W05 | J0 | Транспорт → порт → UDP → TCP; socket, listen/connect, handshake, retransmit на одном примере, timeout/refused; без congestion control | 60 | [A-M02-S02-L03](../A-M02-networking/SYLLABUS.md#a-m02-s02-l03) | Почему connection refused отличается от timeout? | [D07](../../resources/SOURCES.md#d07), [D60](../../resources/SOURCES.md#d60) |
 | <a id="a-m02-s03-l02"></a>`A-M02-S03-L02` | W05 | J0 | Сначала DHCP DORA/options (обзор; DNS-сервер — только выдаваемый параметр), затем DNS: resolver/root/TLD/authoritative, A/AAAA/CNAME, cache, TTL | 60 | [A-M02-S03-L01](../A-M02-networking/SYLLABUS.md#a-m02-s03-l01) | Что выдаёт DHCP и что делает DNS resolver? | [D56](../../resources/SOURCES.md#d56), [D08](../../resources/SOURCES.md#d08) |
-| <a id="a-m02-s03-l03"></a>`A-M02-S03-L03` | W05 | J0 | Метод диагностики; ICMP/TTL, ping/traceroute/dig/ss/curl/tcpdump; NAT/PAT как граница трансляции | 60 | [A-M02-S03-L02](../A-M02-networking/SYLLABUS.md#a-m02-s03-l02) | Почему отсутствие ping не доказывает недоступность HTTPS? | [D05](../../resources/SOURCES.md#d05), [D57](../../resources/SOURCES.md#d57) |
+| <a id="a-m02-s03-l03"></a>`A-M02-S03-L03` | W05 | J0 | ICMP/TTL и границы наблюдений ping/traceroute; dig/ss применяют уже изученное, tcpdump — чтение одного разобранного захвата; NAT/PAT только обзор, curl после HTTP в S04 | 60 | [A-M02-S03-L02](../A-M02-networking/SYLLABUS.md#a-m02-s03-l02) | Почему отсутствие ping не доказывает недоступность HTTPS? | [D05](../../resources/SOURCES.md#d05), [D57](../../resources/SOURCES.md#d57) |
 
 ### Самостоятельная практика и независимый результат
 
@@ -139,7 +139,7 @@
 - Вход: теория недели A-M02-S03-L01–A-M02-S03-L03; для этапов с API используется уже построенный учебный проект; до W12 он не требуется.
 - Контрольная точка 1, 60 мин: Сравнить работающий и неслушающий локальный TCP endpoint на стенде.
 - Контрольная точка 2, 60 мин: На синтетическом DORA-trace различить выдачу IP-параметров; адрес DNS-сервера назвать только как одну из настроек. Затем отдельно проследить разрешение учебного имени и роль DNS-кеша; предварительное знание DNS не требуется для части DHCP.
-- Контрольная точка 3, 60 мин: По безопасным учебным наблюдениям различить DNS-сбой, отсутствие маршрута, ICMP/TTL, NAT/PAT как возможную границу, отказ порта и потерю ответа.
+- Контрольная точка 3, 60 мин: По безопасным учебным наблюдениям различить DNS-сбой, отсутствие маршрута, ICMP/TTL, отказ TCP-порта и потерю ответа; NAT/PAT назвать возможной границей без самостоятельной настройки и диагностики правил.
 - Артефакт: Диагностическая таблица DNS/TCP с обезличенными наблюдениями.
 - Негативный кейс: Неверный DNS-ответ либо сервис не слушает нужный порт.
 - Критерий готовности навыка: Объясняет handshake, retry и resolver; выбирает наблюдение до попытки менять конфигурацию.
@@ -171,7 +171,7 @@
 | ID (запланировано) | Неделя | Уровень | Тема → конкретные понятия | Т, мин | Prerequisite | Junior-вопрос / диагностическая ситуация | Источники темы |
 |---|---|---|---|---|---|---|---|
 | <a id="a-m02-s04-l01"></a>`A-M02-S04-L01` | W06 | J0 | HTTP и proxy; request/response, method/status/header, forward/reverse proxy, upstream, load balancer | 60 | [A-M02-S03-L03](../A-M02-networking/SYLLABUS.md#a-m02-s03-l03) | Почему 502 отличается от DNS-ошибки? | [D04](../../resources/SOURCES.md#d04), [D10](../../resources/SOURCES.md#d10) |
-| <a id="a-m02-s04-l02"></a>`A-M02-S04-L02` | W06 | J0 | TLS и доверие; HTTPS, handshake, hostname, certificate chain, expiry, CA | 60 | [A-M02-S04-L01](../A-M02-networking/SYLLABUS.md#a-m02-s04-l01) | Почему отключение проверки сертификата скрывает проблему? | [D04](../../resources/SOURCES.md#d04), [D09](../../resources/SOURCES.md#d09) |
+| <a id="a-m02-s04-l02"></a>`A-M02-S04-L02` | W06 | J0 | TLS и доверие; кратко шифрование/ключ/подпись → сертификат/CA → hostname/chain/expiry → TLS 1.3 handshake; HTTPS, без криптоалгоритмов | 60 | [A-M02-S04-L01](../A-M02-networking/SYLLABUS.md#a-m02-s04-l01) | Почему отключение проверки сертификата скрывает проблему? | [D04](../../resources/SOURCES.md#d04), [D09](../../resources/SOURCES.md#d09) |
 | <a id="a-m02-s04-l03"></a>`A-M02-S04-L03` | W06 | J0 | Минимальная защита; firewall policy, SSH hardening, least privilege, port exposure | 60 | [A-M02-S04-L02](../A-M02-networking/SYLLABUS.md#a-m02-s04-l02) | Как проверить доступ, не отключая firewall Mac? | [D03](../../resources/SOURCES.md#d03), [D02](../../resources/SOURCES.md#d02) |
 
 ### Самостоятельная практика и независимый результат
@@ -182,7 +182,7 @@
 #### W06 / LAB-A-M02-S04-01 — HTTP, TLS и безопасный доступ
 
 - Вход: теория недели A-M02-S04-L01–A-M02-S04-L03; для этапов с API используется уже построенный учебный проект; до W12 он не требуется.
-- Контрольная точка 1, 60 мин: Сравнить HTTP-ответы API и прокси в изоляции, по схеме найти владельца ошибки.
+- Контрольная точка 1, 60 мин: С помощью разобранных опций curl сравнить HTTP-ответы заранее подготовленного учебного endpoint и прокси в изоляции либо явно синтетические наблюдения; собственный API из W12 не требуется.
 - Контрольная точка 2, 60 мин: Распознать на синтетическом сертификате неверное имя или срок, не добавлять доверие хосту.
 - Контрольная точка 3, 60 мин: Разобрать учебную политику доступа и подготовить безопасный план SSH-проверки.
 - Артефакт: Схема HTTPS→proxy→API и короткий диагностический runbook.

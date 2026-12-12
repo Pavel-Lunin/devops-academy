@@ -4,7 +4,7 @@
 
 - Ступень: B; недели 43–44; глубина тем: M.
 - Цель: Восстановить учебный сервис и данные после контролируемого отказа.
-- Prerequisites: [B-M05-S01-L06](../B-M05-observability/SYLLABUS.md#b-m05-s01-l06) — завершён предыдущий обязательный блок; при пробеле вернуть J0.
+- Prerequisites: [A-M04-S02-L03](../A-M04-containers-app/SYLLABUS.md#a-m04-s02-l03) — проверенный dump/restore; [B-M02-S01-L06](../B-M02-gitops/SYLLABUS.md#b-m02-s01-l06) — цепочка доставки и возврат; [B-M05-S01-L06](../B-M05-observability/SYLLABUS.md#b-m05-s01-l06) — корреляция сигналов и проверка восстановления.
 - Граница глубины: Локальная репетиция не равна дежурству в production.
 - Бюджет: новая теория 6 ч; интервью 2 ч; самостоятельная lab 6 ч; диагностика/заметки 2 ч; всего 16 ч.
 - Самостоятельно: обязательные J0-действия и их диагностика. J1: простой пример/знакомство; M только в B. Метки уточняются у каждого урока.
@@ -27,7 +27,7 @@
 
 | ID (запланировано) | Неделя | Уровень | Тема → конкретные понятия | Т, мин | Prerequisite | Junior-вопрос / диагностическая ситуация | Источники темы |
 |---|---|---|---|---|---|---|---|
-| <a id="b-m06-s01-l01"></a>`B-M06-S01-L01` | W43 | M | Цепочка доставки; source→checks→artifact→configuration→runtime→user result | 60 | [B-M05-S01-L06](../B-M05-observability/SYLLABUS.md#b-m05-s01-l06) | Где проверять, что правильная версия действительно обслуживает запрос? | [D33](../../resources/SOURCES.md#d33), [D20](../../resources/SOURCES.md#d20) |
+| <a id="b-m06-s01-l01"></a>`B-M06-S01-L01` | W43 | M | Цепочка доставки; source→checks→artifact→configuration→runtime→user result | 60 | [A-M04-S02-L03](../A-M04-containers-app/SYLLABUS.md#a-m04-s02-l03), [B-M02-S01-L06](../B-M02-gitops/SYLLABUS.md#b-m02-s01-l06), [B-M05-S01-L06](../B-M05-observability/SYLLABUS.md#b-m05-s01-l06) | Где проверять, что правильная версия действительно обслуживает запрос? | [D33](../../resources/SOURCES.md#d33), [D20](../../resources/SOURCES.md#d20) |
 | <a id="b-m06-s01-l02"></a>`B-M06-S01-L02` | W43 | M | Backup/restore договор; RPO/RTO, consistency, retention, restore verification, responsibility | 60 | [B-M06-S01-L01](../B-M06-integration-incidents/SYLLABUS.md#b-m06-s01-l01) | Почему RTO нельзя получить из размера backup-файла? | [D15](../../resources/SOURCES.md#d15), [D43](../../resources/SOURCES.md#d43) |
 | <a id="b-m06-s01-l03"></a>`B-M06-S01-L03` | W43 | M | Управляемый инцидент; scope, fault budget, recovery path, stop condition, evidence | 60 | [B-M06-S01-L02](../B-M06-integration-incidents/SYLLABUS.md#b-m06-s01-l02) | Когда эксперимент следует немедленно остановить? | [D15](../../resources/SOURCES.md#d15), [D43](../../resources/SOURCES.md#d43) |
 | <a id="b-m06-s01-l04"></a>`B-M06-S01-L04` | W44 | M | Приоритет восстановления; impact, triage, mitigation, root cause, evidence preservation | 60 | [B-M06-S01-L03](../B-M06-integration-incidents/SYLLABUS.md#b-m06-s01-l03) | Почему устранение симптома и причины может происходить в разное время? | [D43](../../resources/SOURCES.md#d43), [D15](../../resources/SOURCES.md#d15) |

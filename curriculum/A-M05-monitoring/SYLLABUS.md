@@ -4,7 +4,7 @@
 
 - Ступень: A; недели 15–16; глубина тем: J0.
 - Цель: Найти сбой по метрикам и логам, проверить качество учебного сигнала.
-- Prerequisites: [A-M04-S02-L03](../A-M04-containers-app/SYLLABUS.md#a-m04-s02-l03) — завершён предыдущий обязательный блок; при пробеле вернуть J0.
+- Prerequisites: [A-M04-S02-L03](../A-M04-containers-app/SYLLABUS.md#a-m04-s02-l03) — работающий API/Compose и восстановление; [A-M03-S03-L02](../A-M03-linux-admin/SYLLABUS.md#a-m03-s03-l02) — CPU/RAM/disk и ограничения наблюдений.
 - Граница глубины: Без HA-хранилищ, tracing-платформы и настоящих уведомлений.
 - Бюджет: новая теория 6 ч; интервью 2 ч; самостоятельная lab 6 ч; диагностика/заметки 2 ч; всего 16 ч.
 - Самостоятельно: обязательные J0-действия и их диагностика. J1: простой пример/знакомство; M только в B. Метки уточняются у каждого урока.
@@ -27,7 +27,7 @@
 
 | ID (запланировано) | Неделя | Уровень | Тема → конкретные понятия | Т, мин | Prerequisite | Junior-вопрос / диагностическая ситуация | Источники темы |
 |---|---|---|---|---|---|---|---|
-| <a id="a-m05-s01-l01"></a>`A-M05-S01-L01` | W15 | J0 | Что наблюдаем; metric/log/trace, gauge/counter, labels, scrape/pull, target | 60 | [A-M04-S02-L03](../A-M04-containers-app/SYLLABUS.md#a-m04-s02-l03) | Почему рост counter сам по себе не равен росту нагрузки? | [D17](../../resources/SOURCES.md#d17), [D19](../../resources/SOURCES.md#d19) |
+| <a id="a-m05-s01-l01"></a>`A-M05-S01-L01` | W15 | J0 | Что наблюдаем; metric/log/trace, gauge/counter, labels, scrape/pull, target | 60 | [A-M04-S02-L03](../A-M04-containers-app/SYLLABUS.md#a-m04-s02-l03), [A-M03-S03-L02](../A-M03-linux-admin/SYLLABUS.md#a-m03-s03-l02) | Почему рост counter сам по себе не равен росту нагрузки? | [D17](../../resources/SOURCES.md#d17), [D19](../../resources/SOURCES.md#d19) |
 | <a id="a-m05-s01-l02"></a>`A-M05-S01-L02` | W15 | J0 | Метрики Linux; node_exporter, CPU/RAM/disk, scrape health, exporter/process | 60 | [A-M05-S01-L01](../A-M05-monitoring/SYLLABUS.md#a-m05-s01-l01) | Почему UP=1 не означает исправность приложения? | [D18](../../resources/SOURCES.md#d18), [D19](../../resources/SOURCES.md#d19) |
 | <a id="a-m05-s01-l03"></a>`A-M05-S01-L03` | W15 | J0 | Метрики API; request count, error ratio, latency, cardinality, basic PromQL | 60 | [A-M05-S01-L02](../A-M05-monitoring/SYLLABUS.md#a-m05-s01-l02) | Почему user_id в label опасен для кардинальности? | [D17](../../resources/SOURCES.md#d17), [D18](../../resources/SOURCES.md#d18) |
 | <a id="a-m05-s01-l04"></a>`A-M05-S01-L04` | W16 | J0 | Панель Grafana; datasource, query, panel, time range, units | 60 | [A-M05-S01-L03](../A-M05-monitoring/SYLLABUS.md#a-m05-s01-l03) | Почему пустая панель не доказывает отсутствие событий? | [D18](../../resources/SOURCES.md#d18), [D19](../../resources/SOURCES.md#d19) |

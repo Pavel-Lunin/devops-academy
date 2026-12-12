@@ -4,7 +4,7 @@
 
 - Ступень: B; недели 45–45; глубина тем: M/J1.
 - Цель: Объяснить границу платформы и сформировать доказуемый следующий шаг.
-- Prerequisites: [B-M06-S01-L06](../B-M06-integration-incidents/SYLLABUS.md#b-m06-s01-l06) — завершён предыдущий обязательный блок; при пробеле вернуть J0.
+- Prerequisites: [B-M06-S01-L06](../B-M06-integration-incidents/SYLLABUS.md#b-m06-s01-l06) — доказательства интеграции и инцидентов; [A-M06-S02-L02](../A-M06-cicd/SYLLABUS.md#a-m06-s02-l02) — цикл доставки/восстановления до DORA.
 - Граница глубины: Без Backstage/Service Mesh, сертификатных требований и гарантии Middle.
 - Бюджет: новая теория 3 ч; интервью 1 ч; самостоятельная lab 3 ч; диагностика/заметки 1 ч; всего 8 ч.
 - Самостоятельно: обязательные J0-действия и их диагностика. J1: простой пример/знакомство; M только в B. Метки уточняются у каждого урока.
@@ -27,7 +27,7 @@
 
 | ID (запланировано) | Неделя | Уровень | Тема → конкретные понятия | Т, мин | Prerequisite | Junior-вопрос / диагностическая ситуация | Источники темы |
 |---|---|---|---|---|---|---|---|
-| <a id="b-m07-s01-l01"></a>`B-M07-S01-L01` | W45 | J1 | Platform как продукт; internal customer, self-service, golden path, ownership, feedback, boundaries | 60 | [B-M06-S01-L06](../B-M06-integration-incidents/SYLLABUS.md#b-m06-s01-l06) | Почему внедрение Backstage само по себе не создаёт платформу? | [D45](../../resources/SOURCES.md#d45), [D44](../../resources/SOURCES.md#d44) |
+| <a id="b-m07-s01-l01"></a>`B-M07-S01-L01` | W45 | J1 | Platform как продукт; internal customer, self-service, golden path, ownership, feedback, boundaries | 60 | [B-M06-S01-L06](../B-M06-integration-incidents/SYLLABUS.md#b-m06-s01-l06), [A-M06-S02-L02](../A-M06-cicd/SYLLABUS.md#a-m06-s02-l02) | Почему внедрение Backstage само по себе не создаёт платформу? | [D45](../../resources/SOURCES.md#d45), [D44](../../resources/SOURCES.md#d44) |
 | <a id="b-m07-s01-l02"></a>`B-M07-S01-L02` | W45 | J1 | Метрики процесса; DORA delivery metrics, throughput/instability, measurement context, gaming risks | 60 | [B-M07-S01-L01](../B-M07-platform-next/SYLLABUS.md#b-m07-s01-l01) | Почему показатели команды нельзя превращать в рейтинг человека? | [D44](../../resources/SOURCES.md#d44), [D45](../../resources/SOURCES.md#d45) |
 | <a id="b-m07-s01-l03"></a>`B-M07-S01-L03` | W45 | M | Переход к рабочему опыту; portfolio evidence, incident boundaries, supervision, skill gaps | 60 | [B-M07-S01-L02](../B-M07-platform-next/SYLLABUS.md#b-m07-s01-l02) | Как показать свой опыт без выдуманного production ownership? | [D44](../../resources/SOURCES.md#d44), [D45](../../resources/SOURCES.md#d45) |
 

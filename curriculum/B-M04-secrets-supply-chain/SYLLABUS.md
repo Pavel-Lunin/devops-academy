@@ -4,7 +4,7 @@
 
 - Ступень: B; недели 39–40; глубина тем: M.
 - Цель: Ограничить путь фиктивного секрета и связать артефакт с происхождением.
-- Prerequisites: [B-M03-S02-L03](../B-M03-terraform/SYLLABUS.md#b-m03-s02-l03) — завершён предыдущий обязательный блок; при пробеле вернуть J0.
+- Prerequisites: [A-M06-S02-L05](../A-M06-cicd/SYLLABUS.md#a-m06-s02-l05) — credentials и происхождение артефакта; [B-M01-S01-L01](../B-M01-kubernetes-helm/SYLLABUS.md#b-m01-s01-l01) — workload identity/RBAC; [B-M03-S01-L04](../B-M03-terraform/SYLLABUS.md#b-m03-s01-l04) — IAM и граница доступа.
 - Граница глубины: Без реальных токенов, HA Vault/PKI и обещания уровня SLSA по наличию файла.
 - Бюджет: новая теория 6 ч; интервью 2 ч; самостоятельная lab 6 ч; диагностика/заметки 2 ч; всего 16 ч.
 - Самостоятельно: обязательные J0-действия и их диагностика. J1: простой пример/знакомство; M только в B. Метки уточняются у каждого урока.
@@ -27,7 +27,7 @@
 
 | ID (запланировано) | Неделя | Уровень | Тема → конкретные понятия | Т, мин | Prerequisite | Junior-вопрос / диагностическая ситуация | Источники темы |
 |---|---|---|---|---|---|---|---|
-| <a id="b-m04-s01-l01"></a>`B-M04-S01-L01` | W39 | M | Секрет как жизненный цикл; storage, access, issuance, rotation, revocation, audit | 60 | [B-M03-S02-L03](../B-M03-terraform/SYLLABUS.md#b-m03-s02-l03) | Почему шифрование диска не решает лишние права приложения? | [D39](../../resources/SOURCES.md#d39), [D40](../../resources/SOURCES.md#d40) |
+| <a id="b-m04-s01-l01"></a>`B-M04-S01-L01` | W39 | M | Секрет как жизненный цикл; storage, access, issuance, rotation, revocation, audit | 60 | [A-M06-S02-L05](../A-M06-cicd/SYLLABUS.md#a-m06-s02-l05), [B-M01-S01-L01](../B-M01-kubernetes-helm/SYLLABUS.md#b-m01-s01-l01), [B-M03-S01-L04](../B-M03-terraform/SYLLABUS.md#b-m03-s01-l04) | Почему шифрование диска не решает лишние права приложения? | [D39](../../resources/SOURCES.md#d39), [D40](../../resources/SOURCES.md#d40) |
 | <a id="b-m04-s01-l02"></a>`B-M04-S01-L02` | W39 | M | Vault модель; server/client, auth, policies, lease, dev-mode limitations | 60 | [B-M04-S01-L01](../B-M04-secrets-supply-chain/SYLLABUS.md#b-m04-s01-l01) | Почему dev root token нельзя переносить в production? | [D39](../../resources/SOURCES.md#d39), [D40](../../resources/SOURCES.md#d40) |
 | <a id="b-m04-s01-l03"></a>`B-M04-S01-L03` | W39 | M | Интеграция без реальных значений; secret reference, delivery, workload identity overview, exposure paths | 60 | [B-M04-S01-L02](../B-M04-secrets-supply-chain/SYLLABUS.md#b-m04-s01-l02) | Где секрет может утечь между CI и процессом? | [D39](../../resources/SOURCES.md#d39), [D40](../../resources/SOURCES.md#d40) |
 | <a id="b-m04-s01-l04"></a>`B-M04-S01-L04` | W40 | M | Provenance и digest; source/build/artifact binding, attestation, verification, threat model | 60 | [B-M04-S01-L03](../B-M04-secrets-supply-chain/SYLLABUS.md#b-m04-s01-l03) | Почему подпись без проверки доверия мало что доказывает? | [D39](../../resources/SOURCES.md#d39), [D40](../../resources/SOURCES.md#d40) |

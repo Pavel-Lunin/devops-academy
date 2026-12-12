@@ -4,7 +4,7 @@
 
 - Ступень: A; недели 28–29; глубина тем: J1.
 - Цель: Объяснить VM/network/IAM и проверить локальный Terraform lifecycle.
-- Prerequisites: [A-M08-S02-L06](../A-M08-kubernetes/SYLLABUS.md#a-m08-s02-l06) — завершён предыдущий обязательный блок; при пробеле вернуть J0.
+- Prerequisites: [A-M01-S01-L01](../A-M01-linux-start/SYLLABUS.md#a-m01-s01-l01) — VM/контейнер и host/guest; [A-M02-S04-L03](../A-M02-networking/SYLLABUS.md#a-m02-s04-l03) — IP/маршруты и фильтрация; [A-M03-S01-L04](../A-M03-linux-admin/SYLLABUS.md#a-m03-s01-l04) — identity и least privilege.
 - Граница глубины: Это не подтверждает опыт cloud apply, remote backend и production IAM.
 - Бюджет: новая теория 6 ч; интервью 2 ч; самостоятельная lab 6 ч; диагностика/заметки 2 ч; всего 16 ч.
 - Самостоятельно: обязательные J0-действия и их диагностика. J1: простой пример/знакомство; M только в B. Метки уточняются у каждого урока.
@@ -27,7 +27,7 @@
 
 | ID (запланировано) | Неделя | Уровень | Тема → конкретные понятия | Т, мин | Prerequisite | Junior-вопрос / диагностическая ситуация | Источники темы |
 |---|---|---|---|---|---|---|---|
-| <a id="a-m09-s01-l01"></a>`A-M09-S01-L01` | W28 | J1 | IaaS и границы; VM, image, disk, network/subnet, managed service, region/zone | 60 | [A-M08-S02-L06](../A-M08-kubernetes/SYLLABUS.md#a-m08-s02-l06) | Чем облачная VM отличается от процесса в контейнере? | [D37](../../resources/SOURCES.md#d37), [D38](../../resources/SOURCES.md#d38) |
+| <a id="a-m09-s01-l01"></a>`A-M09-S01-L01` | W28 | J1 | IaaS и границы; VM, image, disk, network/subnet, managed service, region/zone | 60 | [A-M01-S01-L01](../A-M01-linux-start/SYLLABUS.md#a-m01-s01-l01), [A-M02-S04-L03](../A-M02-networking/SYLLABUS.md#a-m02-s04-l03), [A-M03-S01-L04](../A-M03-linux-admin/SYLLABUS.md#a-m03-s01-l04) | Чем облачная VM отличается от процесса в контейнере? | [D37](../../resources/SOURCES.md#d37), [D38](../../resources/SOURCES.md#d38) |
 | <a id="a-m09-s01-l02"></a>`A-M09-S01-L02` | W28 | J1 | IAM и затраты; identity/role, least privilege, quota/budget, shared responsibility | 60 | [A-M09-S01-L01](../A-M09-cloud-iac/SYLLABUS.md#a-m09-s01-l01) | Почему удаление VM не гарантирует прекращение всех расходов? | [D38](../../resources/SOURCES.md#d38), [D37](../../resources/SOURCES.md#d37) |
 | <a id="a-m09-s01-l03"></a>`A-M09-S01-L03` | W28 | J1 | Terraform mental model; HCL, resource/provider, dependency graph, init/validate/plan, state | 60 | [A-M09-S01-L02](../A-M09-cloud-iac/SYLLABUS.md#a-m09-s01-l02) | Чем план отличается от применённого изменения? | [D34](../../resources/SOURCES.md#d34), [D37](../../resources/SOURCES.md#d37) |
 | <a id="a-m09-s01-l04"></a>`A-M09-S01-L04` | W29 | J1 | State и план; resource address, input/output, state mapping, sensitive data, plan inspection | 60 | [A-M09-S01-L03](../A-M09-cloud-iac/SYLLABUS.md#a-m09-s01-l03) | Почему state нельзя коммитить даже после удаления пароля из HCL? | [D35](../../resources/SOURCES.md#d35), [D34](../../resources/SOURCES.md#d34) |

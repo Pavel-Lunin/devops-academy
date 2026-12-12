@@ -4,7 +4,7 @@
 
 - Ступень: A; недели 7–11; глубина тем: J0/J1.
 - Цель: Управлять учебным сервисом, доступами и ресурсами Linux.
-- Prerequisites: [A-M02-S04-L03](../A-M02-networking/SYLLABUS.md#a-m02-s04-l03) — завершён предыдущий обязательный блок; при пробеле вернуть J0.
+- Prerequisites: [A-M01-S01-L04](../A-M01-linux-start/SYLLABUS.md#a-m01-s01-l04) — файлы и rwx; [A-M01-S01-L05](../A-M01-linux-start/SYLLABUS.md#a-m01-s01-l05) — процесс/окружение; [A-M02-S04-L03](../A-M02-networking/SYLLABUS.md#a-m02-s04-l03) — граница сетевого доступа перед SSH.
 - Граница глубины: Без kernel tuning, LVM/RAID-кластера и полной hardening-платформы.
 - Бюджет: новая теория 15 ч; интервью 5 ч; самостоятельная lab 15 ч; диагностика/заметки 5 ч; всего 40 ч.
 - Самостоятельно: обязательные J0-действия и их диагностика. J1: простой пример/знакомство; M только в B. Метки уточняются у каждого урока.
@@ -29,12 +29,12 @@
 
 | ID (запланировано) | Неделя | Уровень | Тема → конкретные понятия | Т, мин | Prerequisite | Junior-вопрос / диагностическая ситуация | Источники темы |
 |---|---|---|---|---|---|---|---|
-| <a id="a-m03-s01-l01"></a>`A-M03-S01-L01` | W07 | J0 | GNU/Linux и FHS глубже; kernel/userspace, /etc /var /proc /tmp, configuration/runtime data | 60 | [A-M02-S04-L03](../A-M02-networking/SYLLABUS.md#a-m02-s04-l03) | Почему /proc отличается от обычного диска? | [D01](../../resources/SOURCES.md#d01), [D03](../../resources/SOURCES.md#d03) |
+| <a id="a-m03-s01-l01"></a>`A-M03-S01-L01` | W07 | J0 | GNU/Linux и FHS глубже; kernel/userspace, /etc /var /proc /tmp, configuration/runtime data | 60 | [A-M01-S01-L02](../A-M01-linux-start/SYLLABUS.md#a-m01-s01-l02), [A-M01-S01-L05](../A-M01-linux-start/SYLLABUS.md#a-m01-s01-l05) | Почему /proc отличается от обычного диска? | [D01](../../resources/SOURCES.md#d01), [D03](../../resources/SOURCES.md#d03) |
 | <a id="a-m03-s01-l02"></a>`A-M03-S01-L02` | W07 | J0 | inode и links; metadata, hard link, symlink, unlink, открытый файл | 60 | [A-M03-S01-L01](../A-M03-linux-admin/SYLLABUS.md#a-m03-s01-l01) | Почему удалённый файл может продолжать занимать место? | [D01](../../resources/SOURCES.md#d01), [D03](../../resources/SOURCES.md#d03) |
 | <a id="a-m03-s01-l03"></a>`A-M03-S01-L03` | W07 | J0 | Владение и доступ; users/groups, uid/gid, umask, chmod/chown, directory execute | 60 | [A-M03-S01-L02](../A-M03-linux-admin/SYLLABUS.md#a-m03-s01-l02) | Почему чтение файла зависит от прав каталогов в пути? | [D01](../../resources/SOURCES.md#d01), [D03](../../resources/SOURCES.md#d03) |
 | <a id="a-m03-s01-l04"></a>`A-M03-S01-L04` | W08 | J0 | Учётная запись и sudo; users/groups, least privilege, sudo scope, authentication/authorization | 60 | [A-M03-S01-L03](../A-M03-linux-admin/SYLLABUS.md#a-m03-s01-l03) | Почему sudo не является исправлением владельца файла? | [D02](../../resources/SOURCES.md#d02), [D01](../../resources/SOURCES.md#d01) |
 | <a id="a-m03-s01-l05"></a>`A-M03-S01-L05` | W08 | J1 | ACL и безопасные изменения; ACL basics, effective permission, configuration validation, rollback | 60 | [A-M03-S01-L04](../A-M03-linux-admin/SYLLABUS.md#a-m03-s01-l04) | Почему rwx может не объяснять весь доступ? | [D01](../../resources/SOURCES.md#d01), [D02](../../resources/SOURCES.md#d02) |
-| <a id="a-m03-s01-l06"></a>`A-M03-S01-L06` | W08 | J0 | Пакеты и удалённый доступ; apt, repository, package metadata, SSH client/server, known_hosts | 60 | [A-M03-S01-L05](../A-M03-linux-admin/SYLLABUS.md#a-m03-s01-l05) | Почему fingerprint нельзя принимать вслепую? | [D01](../../resources/SOURCES.md#d01), [D03](../../resources/SOURCES.md#d03) |
+| <a id="a-m03-s01-l06"></a>`A-M03-S01-L06` | W08 | J0 | Пакеты и удалённый доступ; apt, repository, package metadata, SSH client/server, known_hosts | 60 | [A-M03-S01-L05](../A-M03-linux-admin/SYLLABUS.md#a-m03-s01-l05) , [A-M02-S04-L03](../A-M02-networking/SYLLABUS.md#a-m02-s04-l03) | Почему fingerprint нельзя принимать вслепую? | [D01](../../resources/SOURCES.md#d01), [D03](../../resources/SOURCES.md#d03) |
 
 ### Самостоятельная практика и независимый результат
 

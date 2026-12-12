@@ -4,7 +4,7 @@
 
 - Ступень: A; недели 12–14; глубина тем: J0/J1.
 - Цель: Упаковать минимальный API, сохранить данные и распознать сбой зависимости.
-- Prerequisites: [A-M03-S03-L03](../A-M03-linux-admin/SYLLABUS.md#a-m03-s03-l03) — завершён предыдущий обязательный блок; при пробеле вернуть J0.
+- Prerequisites: [A-M03-S02-L03](../A-M03-linux-admin/SYLLABUS.md#a-m03-s02-l03) — процесс, сервис и журнал; [A-M03-S03-L02](../A-M03-linux-admin/SYLLABUS.md#a-m03-s03-l02) — файловая система и ресурсы; [A-M02-S03-L02](../A-M02-networking/SYLLABUS.md#a-m02-s03-l02) — TCP/UDP, порты и DNS; [A-M02-S04-L02](../A-M02-networking/SYLLABUS.md#a-m02-s04-l02) — HTTP/TLS.
 - Граница глубины: Без нового большого backend, ORM и ручной реализации runtime.
 - Бюджет: новая теория 9 ч; интервью 3 ч; самостоятельная lab 9 ч; диагностика/заметки 3 ч; всего 24 ч.
 - Самостоятельно: обязательные J0-действия и их диагностика. J1: простой пример/знакомство; M только в B. Метки уточняются у каждого урока.
@@ -28,7 +28,7 @@
 
 | ID (запланировано) | Неделя | Уровень | Тема → конкретные понятия | Т, мин | Prerequisite | Junior-вопрос / диагностическая ситуация | Источники темы |
 |---|---|---|---|---|---|---|---|
-| <a id="a-m04-s01-l01"></a>`A-M04-S01-L01` | W12 | J0 | Конфигурация процесса; JSON/YAML, schema/parse, env/config, 12-Factor config/build/run/logs | 60 | [A-M03-S03-L03](../A-M03-linux-admin/SYLLABUS.md#a-m03-s03-l03) | Почему валидный YAML ещё не означает верную конфигурацию? | [D16](../../resources/SOURCES.md#d16), [D46](../../resources/SOURCES.md#d46) |
+| <a id="a-m04-s01-l01"></a>`A-M04-S01-L01` | W12 | J0 | Конфигурация процесса; JSON/YAML, schema/parse, env/config, 12-Factor config/build/run/logs | 60 | [A-M03-S02-L03](../A-M03-linux-admin/SYLLABUS.md#a-m03-s02-l03), [A-M03-S03-L02](../A-M03-linux-admin/SYLLABUS.md#a-m03-s03-l02), [A-M02-S03-L02](../A-M02-networking/SYLLABUS.md#a-m02-s03-l02), [A-M02-S04-L02](../A-M02-networking/SYLLABUS.md#a-m02-s04-l02) | Почему валидный YAML ещё не означает верную конфигурацию? | [D16](../../resources/SOURCES.md#d16), [D46](../../resources/SOURCES.md#d46) |
 | <a id="a-m04-s01-l02"></a>`A-M04-S01-L02` | W12 | J0 | Небольшой TS HTTP API; health/ready/version, dependency, timeout, request/log, HTTP status | 60 | [A-M04-S01-L01](../A-M04-containers-app/SYLLABUS.md#a-m04-s01-l01) | Почему живой процесс может быть не готов принимать запросы? | [D46](../../resources/SOURCES.md#d46), [D04](../../resources/SOURCES.md#d04) |
 | <a id="a-m04-s01-l03"></a>`A-M04-S01-L03` | W12 | J1 | Остановка и данные; graceful shutdown, signal, connection lifecycle, PostgreSQL role overview | 60 | [A-M04-S01-L02](../A-M04-containers-app/SYLLABUS.md#a-m04-s01-l02) | Почему остановка не должна оставлять зависшие соединения? | [D46](../../resources/SOURCES.md#d46), [D16](../../resources/SOURCES.md#d16) |
 | <a id="a-m04-s01-l04"></a>`A-M04-S01-L04` | W13 | J0 | Образ и контейнер; image/layer/container, filesystem, Dockerfile, build context, cache | 60 | [A-M04-S01-L03](../A-M04-containers-app/SYLLABUS.md#a-m04-s01-l03) | Почему пересборка зависит от порядка слоёв? | [D16](../../resources/SOURCES.md#d16), [D11](../../resources/SOURCES.md#d11) |
@@ -88,7 +88,7 @@
 |---|---|---|---|---|---|---|---|
 | <a id="a-m04-s02-l01"></a>`A-M04-S02-L01` | W14 | J0 | Несколько процессов; Compose services/networks/volumes, lifecycle, healthcheck, logs | 60 | [A-M04-S01-L06](../A-M04-containers-app/SYLLABUS.md#a-m04-s01-l06) | Почему порядок старта не гарантирует готовность БД? | [D12](../../resources/SOURCES.md#d12), [D15](../../resources/SOURCES.md#d15) |
 | <a id="a-m04-s02-l02"></a>`A-M04-S02-L02` | W14 | J1 | SQL для эксплуатации; PostgreSQL connection, table, SELECT, transaction, migration basics | 60 | [A-M04-S02-L01](../A-M04-containers-app/SYLLABUS.md#a-m04-s02-l01) | Почему соединение к БД не доказывает наличие нужной схемы? | [D14](../../resources/SOURCES.md#d14), [D16](../../resources/SOURCES.md#d16) |
-| <a id="a-m04-s02-l03"></a>`A-M04-S02-L03` | W14 | J0 | Состояние и восстановление; persistence, SQL dump/restore, verification; миграции и PITR обзор J1 | 60 | [A-M04-S02-L02](../A-M04-containers-app/SYLLABUS.md#a-m04-s02-l02) | Почему файл backup без restore не подтверждает восстановимость? | [D12](../../resources/SOURCES.md#d12), [D15](../../resources/SOURCES.md#d15) |
+| <a id="a-m04-s02-l03"></a>`A-M04-S02-L03` | W14 | J0 | Состояние и восстановление; persistence, SQL dump/restore: подготовить БД/роли, обработать ошибки psql и проверить данные; миграции и PITR обзор J1 | 60 | [A-M04-S02-L02](../A-M04-containers-app/SYLLABUS.md#a-m04-s02-l02) | Почему файл backup без restore не подтверждает восстановимость? | [D12](../../resources/SOURCES.md#d12), [D15](../../resources/SOURCES.md#d15) |
 
 ### Самостоятельная практика и независимый результат
 

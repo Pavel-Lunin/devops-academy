@@ -4,7 +4,7 @@
 
 - Ступень: B; недели 36–38; глубина тем: M.
 - Цель: Выделить модуль, обнаружить drift и аргументировать безопасную работу со state.
-- Prerequisites: [B-M02-S01-L06](../B-M02-gitops/SYLLABUS.md#b-m02-s01-l06) — завершён предыдущий обязательный блок; при пробеле вернуть J0.
+- Prerequisites: [A-M09-S01-L06](../A-M09-cloud-iac/SYLLABUS.md#a-m09-s01-l06) — HCL, lifecycle, IAM и локальный state; [A-M06-S02-L03](../A-M06-cicd/SYLLABUS.md#a-m06-s02-l03) — review и границы прав.
 - Граница глубины: Без обязательных облачных расходов; локальная модель не выдаётся за cloud production.
 - Бюджет: новая теория 9 ч; интервью 3 ч; самостоятельная lab 9 ч; диагностика/заметки 3 ч; всего 24 ч.
 - Самостоятельно: обязательные J0-действия и их диагностика. J1: простой пример/знакомство; M только в B. Метки уточняются у каждого урока.
@@ -28,7 +28,7 @@
 
 | ID (запланировано) | Неделя | Уровень | Тема → конкретные понятия | Т, мин | Prerequisite | Junior-вопрос / диагностическая ситуация | Источники темы |
 |---|---|---|---|---|---|---|---|
-| <a id="b-m03-s01-l01"></a>`B-M03-S01-L01` | W36 | M | Модуль и контракт; root/child module, variables, types, validation, outputs, dependency | 60 | [B-M02-S01-L06](../B-M02-gitops/SYLLABUS.md#b-m02-s01-l06) | Почему модуль не должен скрывать неконтролируемые побочные эффекты? | [D34](../../resources/SOURCES.md#d34), [D35](../../resources/SOURCES.md#d35) |
+| <a id="b-m03-s01-l01"></a>`B-M03-S01-L01` | W36 | M | Модуль и контракт; root/child module, variables, types, validation, outputs, dependency | 60 | [A-M09-S01-L06](../A-M09-cloud-iac/SYLLABUS.md#a-m09-s01-l06), [A-M06-S02-L03](../A-M06-cicd/SYLLABUS.md#a-m06-s02-l03) | Почему модуль не должен скрывать неконтролируемые побочные эффекты? | [D34](../../resources/SOURCES.md#d34), [D35](../../resources/SOURCES.md#d35) |
 | <a id="b-m03-s01-l02"></a>`B-M03-S01-L02` | W36 | M | Окружение и версия; provider/version constraints, lockfile, modules, state separation | 60 | [B-M03-S01-L01](../B-M03-terraform/SYLLABUS.md#b-m03-s01-l01) | Почему workspace не является полноценной границей доступа? | [D35](../../resources/SOURCES.md#d35), [D38](../../resources/SOURCES.md#d38) |
 | <a id="b-m03-s01-l03"></a>`B-M03-S01-L03` | W36 | M | План как доказательство; plan review, resource address, moved/refactor concepts, replacement | 60 | [B-M03-S01-L02](../B-M03-terraform/SYLLABUS.md#b-m03-s01-l02) | Почему рефакторинг пути может выглядеть как удаление и создание? | [D35](../../resources/SOURCES.md#d35), [D38](../../resources/SOURCES.md#d38) |
 | <a id="b-m03-s01-l04"></a>`B-M03-S01-L04` | W37 | M | Один cloud глубже; VM/subnet, routes, security boundary, service account/IAM, cost ownership | 60 | [B-M03-S01-L03](../B-M03-terraform/SYLLABUS.md#b-m03-s01-l03) | Чем доступ к API отличается от сетевой достижимости VM? | [D37](../../resources/SOURCES.md#d37), [D38](../../resources/SOURCES.md#d38) |

@@ -4,7 +4,7 @@
 
 - Ступень: A; недели 17–20; глубина тем: J0/J1.
 - Цель: Собрать проверяемый артефакт и контролировать локальный выпуск/возврат.
-- Prerequisites: [A-M05-S01-L06](../A-M05-monitoring/SYLLABUS.md#a-m05-s01-l06) — завершён предыдущий обязательный блок; при пробеле вернуть J0.
+- Prerequisites: [A-M04-S01-L05](../A-M04-containers-app/SYLLABUS.md#a-m04-s01-l05) — сборка, tag/digest и registry; [A-M03-S02-L05](../A-M03-linux-admin/SYLLABUS.md#a-m03-s02-l05) — Bash и exit status; [A-M05-S01-L06](../A-M05-monitoring/SYLLABUS.md#a-m05-s01-l06) — сигнал, runbook и проверка восстановления.
 - Граница глубины: Без обязательного внешнего registry, публикации и реальных signing keys.
 - Бюджет: новая теория 12 ч; интервью 4 ч; самостоятельная lab 12 ч; диагностика/заметки 4 ч; всего 32 ч.
 - Самостоятельно: обязательные J0-действия и их диагностика. J1: простой пример/знакомство; M только в B. Метки уточняются у каждого урока.
@@ -28,7 +28,7 @@
 
 | ID (запланировано) | Неделя | Уровень | Тема → конкретные понятия | Т, мин | Prerequisite | Junior-вопрос / диагностическая ситуация | Источники темы |
 |---|---|---|---|---|---|---|---|
-| <a id="a-m06-s01-l01"></a>`A-M06-S01-L01` | W17 | J0 | CI/CD и Git-триггеры; PR/branch/tag, merge checks, feedback, repeatability | 60 | [A-M05-S01-L06](../A-M05-monitoring/SYLLABUS.md#a-m05-s01-l06) | Почему успешный push не равен успешному релизу? | [D20](../../resources/SOURCES.md#d20), [D13](../../resources/SOURCES.md#d13) |
+| <a id="a-m06-s01-l01"></a>`A-M06-S01-L01` | W17 | J0 | CI/CD и Git-триггеры; PR/branch/tag, merge checks, feedback, repeatability | 60 | [A-M04-S01-L05](../A-M04-containers-app/SYLLABUS.md#a-m04-s01-l05), [A-M03-S02-L05](../A-M03-linux-admin/SYLLABUS.md#a-m03-s02-l05), [A-M05-S01-L06](../A-M05-monitoring/SYLLABUS.md#a-m05-s01-l06) | Почему успешный push не равен успешному релизу? | [D20](../../resources/SOURCES.md#d20), [D13](../../resources/SOURCES.md#d13) |
 | <a id="a-m06-s01-l02"></a>`A-M06-S01-L02` | W17 | J0 | Jenkins и агент; controller/agent, workspace, executor, trust boundary, labels | 60 | [A-M06-S01-L01](../A-M06-cicd/SYLLABUS.md#a-m06-s01-l01) | Почему нельзя отдавать непроверенному PR привилегии агента? | [D20](../../resources/SOURCES.md#d20), [D13](../../resources/SOURCES.md#d13) |
 | <a id="a-m06-s01-l03"></a>`A-M06-S01-L03` | W17 | J0 | Jenkinsfile; stages/steps, Declarative pipeline, checkout, timeout, exit status | 60 | [A-M06-S01-L02](../A-M06-cicd/SYLLABUS.md#a-m06-s01-l02) | Почему pipeline должен падать при ошибке тестов? | [D20](../../resources/SOURCES.md#d20), [D13](../../resources/SOURCES.md#d13) |
 | <a id="a-m06-s01-l04"></a>`A-M06-S01-L04` | W18 | J0 | Cache и artifact; cache key/invalidation, dependency lock, retention, test reports | 60 | [A-M06-S01-L03](../A-M06-cicd/SYLLABUS.md#a-m06-s01-l03) | Почему cache нельзя считать сохраняемым релизным артефактом? | [D20](../../resources/SOURCES.md#d20), [D11](../../resources/SOURCES.md#d11) |

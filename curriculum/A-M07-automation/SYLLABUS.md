@@ -4,7 +4,7 @@
 
 - Ступень: A; недели 21–23; глубина тем: J0/J1.
 - Цель: Повторить конфигурацию двух Linux-гостей и написать безопасную CLI-проверку.
-- Prerequisites: [A-M06-S02-L06](../A-M06-cicd/SYLLABUS.md#a-m06-s02-l06) — завершён предыдущий обязательный блок; при пробеле вернуть J0.
+- Prerequisites: [A-M03-S01-L06](../A-M03-linux-admin/SYLLABUS.md#a-m03-s01-l06) — SSH и пакеты; [A-M03-S02-L05](../A-M03-linux-admin/SYLLABUS.md#a-m03-s02-l05) — сервис и идемпотентность; [A-M04-S01-L01](../A-M04-containers-app/SYLLABUS.md#a-m04-s01-l01) — YAML/config.
 - Граница глубины: Без разработки фреймворка и нового общего курса программирования.
 - Бюджет: новая теория 9 ч; интервью 3 ч; самостоятельная lab 9 ч; диагностика/заметки 3 ч; всего 24 ч.
 - Самостоятельно: обязательные J0-действия и их диагностика. J1: простой пример/знакомство; M только в B. Метки уточняются у каждого урока.
@@ -28,9 +28,9 @@
 
 | ID (запланировано) | Неделя | Уровень | Тема → конкретные понятия | Т, мин | Prerequisite | Junior-вопрос / диагностическая ситуация | Источники темы |
 |---|---|---|---|---|---|---|---|
-| <a id="a-m07-s01-l01"></a>`A-M07-S01-L01` | W21 | J0 | Модель Ansible; control/managed node, inventory, groups, SSH boundary, module | 60 | [A-M06-S02-L06](../A-M06-cicd/SYLLABUS.md#a-m06-s02-l06) | Почему автоматизация требует уже понятной ручной операции? | [D23](../../resources/SOURCES.md#d23), [D24](../../resources/SOURCES.md#d24) |
+| <a id="a-m07-s01-l01"></a>`A-M07-S01-L01` | W21 | J0 | Модель Ansible; control/managed node, inventory, groups, SSH boundary, module | 60 | [A-M03-S01-L06](../A-M03-linux-admin/SYLLABUS.md#a-m03-s01-l06), [A-M03-S02-L05](../A-M03-linux-admin/SYLLABUS.md#a-m03-s02-l05), [A-M04-S01-L01](../A-M04-containers-app/SYLLABUS.md#a-m04-s01-l01) | Почему автоматизация требует уже понятной ручной операции? | [D23](../../resources/SOURCES.md#d23), [D24](../../resources/SOURCES.md#d24) |
 | <a id="a-m07-s01-l02"></a>`A-M07-S01-L02` | W21 | J0 | Задачи и состояние; playbook, module arguments, desired state, changed/ok/failed | 60 | [A-M07-S01-L01](../A-M07-automation/SYLLABUS.md#a-m07-s01-l01) | Чем идемпотентность отличается от отсутствия ошибок? | [D23](../../resources/SOURCES.md#d23), [D24](../../resources/SOURCES.md#d24) |
-| <a id="a-m07-s01-l03"></a>`A-M07-S01-L03` | W21 | J0 | Проверка изменений; check/diff, limitations, target limit, sensitive output | 60 | [A-M07-S01-L02](../A-M07-automation/SYLLABUS.md#a-m07-s01-l02) | Почему check mode не заменяет выполнение и проверку сервиса? | [D23](../../resources/SOURCES.md#d23), [D24](../../resources/SOURCES.md#d24) |
+| <a id="a-m07-s01-l03"></a>`A-M07-S01-L03` | W21 | J0 | Проверка изменений; check/diff, ограничения check_mode: false, target limit, секреты в diff | 60 | [A-M07-S01-L02](../A-M07-automation/SYLLABUS.md#a-m07-s01-l02) | Почему check mode не заменяет выполнение и проверку сервиса? | [D23](../../resources/SOURCES.md#d23), [D24](../../resources/SOURCES.md#d24) |
 | <a id="a-m07-s01-l04"></a>`A-M07-S01-L04` | W22 | J0 | Переиспользование; roles, defaults/vars, inventory precedence basics, templates | 60 | [A-M07-S01-L03](../A-M07-automation/SYLLABUS.md#a-m07-s01-l03) | Почему одно имя переменной может давать разные результаты? | [D23](../../resources/SOURCES.md#d23), [D24](../../resources/SOURCES.md#d24) |
 | <a id="a-m07-s01-l05"></a>`A-M07-S01-L05` | W22 | J0 | События изменения; handlers, notify, restart/reload, ordering, idempotence | 60 | [A-M07-S01-L04](../A-M07-automation/SYLLABUS.md#a-m07-s01-l04) | Почему безусловный restart на каждом запуске нежелателен? | [D23](../../resources/SOURCES.md#d23), [D24](../../resources/SOURCES.md#d24) |
 | <a id="a-m07-s01-l06"></a>`A-M07-S01-L06` | W22 | J1 | Надёжная автоматизация; validation, secret references, no_log limits, postconditions | 60 | [A-M07-S01-L05](../A-M07-automation/SYLLABUS.md#a-m07-s01-l05) | Почему успешный playbook не доказывает доступность endpoint? | [D23](../../resources/SOURCES.md#d23), [D24](../../resources/SOURCES.md#d24) |

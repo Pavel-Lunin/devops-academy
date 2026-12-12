@@ -4,7 +4,8 @@
 
 - Ступень: B; недели 34–35; глубина тем: M.
 - Цель: Объяснить reconciliation, drift и контролируемое возвращение конфигурации.
-- Prerequisites: [B-M01-S02-L03](../B-M01-kubernetes-helm/SYLLABUS.md#b-m01-s02-l03) — завершён предыдущий обязательный блок; при пробеле вернуть J0.
+- Prerequisites: [B-M01-S02-L03](../B-M01-kubernetes-helm/SYLLABUS.md#b-m01-s02-l03) — Helm render/upgrade/rollback; [A-M06-S01-L05](../A-M06-cicd/SYLLABUS.md#a-m06-s01-l05) — проверенный артефакт и immutable reference; [A-M08-S01-L03](../A-M08-kubernetes/SYLLABUS.md#a-m08-s01-l03) — desired/observed state.
+- Для D33 читать Application и sync/status; исключить внешний LoadBalancer, добавление внешнего кластера с admin role и непроверенный ARM64 guestbook.
 - Граница глубины: Без публичного репозитория с секретами и CI/GitOps суперправ.
 - Бюджет: новая теория 6 ч; интервью 2 ч; самостоятельная lab 6 ч; диагностика/заметки 2 ч; всего 16 ч.
 - Самостоятельно: обязательные J0-действия и их диагностика. J1: простой пример/знакомство; M только в B. Метки уточняются у каждого урока.
@@ -27,7 +28,7 @@
 
 | ID (запланировано) | Неделя | Уровень | Тема → конкретные понятия | Т, мин | Prerequisite | Junior-вопрос / диагностическая ситуация | Источники темы |
 |---|---|---|---|---|---|---|---|
-| <a id="b-m02-s01-l01"></a>`B-M02-S01-L01` | W34 | M | Reconciliation доставки; Git desired state, observed state, drift, sync, health | 60 | [B-M01-S02-L03](../B-M01-kubernetes-helm/SYLLABUS.md#b-m01-s02-l03) | Почему synced и healthy не одно и то же? | [D33](../../resources/SOURCES.md#d33), [D32](../../resources/SOURCES.md#d32) |
+| <a id="b-m02-s01-l01"></a>`B-M02-S01-L01` | W34 | M | Reconciliation доставки; Git desired state, observed state, drift, sync, health | 60 | [B-M01-S02-L03](../B-M01-kubernetes-helm/SYLLABUS.md#b-m01-s02-l03), [A-M06-S01-L05](../A-M06-cicd/SYLLABUS.md#a-m06-s01-l05), [A-M08-S01-L03](../A-M08-kubernetes/SYLLABUS.md#a-m08-s01-l03) | Почему synced и healthy не одно и то же? | [D33](../../resources/SOURCES.md#d33), [D32](../../resources/SOURCES.md#d32) |
 | <a id="b-m02-s01-l02"></a>`B-M02-S01-L02` | W34 | M | Argo CD модель; Application, source, destination, project/scope, revision | 60 | [B-M02-S01-L01](../B-M02-gitops/SYLLABUS.md#b-m02-s01-l01) | Почему неверная destination опасна даже при правильном chart? | [D33](../../resources/SOURCES.md#d33), [D32](../../resources/SOURCES.md#d32) |
 | <a id="b-m02-s01-l03"></a>`B-M02-S01-L03` | W34 | M | Граница CI/GitOps; build artifact versus configuration change, approvals, immutable reference | 60 | [B-M02-S01-L02](../B-M02-gitops/SYLLABUS.md#b-m02-s01-l02) | Кто должен менять tag образа и кто применяет конфигурацию? | [D33](../../resources/SOURCES.md#d33), [D32](../../resources/SOURCES.md#d32) |
 | <a id="b-m02-s01-l04"></a>`B-M02-S01-L04` | W35 | M | Политика синхронизации; manual/automatic sync, prune, self-heal, blast radius | 60 | [B-M02-S01-L03](../B-M02-gitops/SYLLABUS.md#b-m02-s01-l03) | Почему auto-prune требует отдельного решения о риске? | [D33](../../resources/SOURCES.md#d33), [D32](../../resources/SOURCES.md#d32) |

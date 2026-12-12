@@ -4,7 +4,8 @@
 
 - Ступень: B; недели 31–33; глубина тем: M.
 - Цель: Ограничить доступы/ресурсы и управлять упаковкой существующего API.
-- Prerequisites: [A-M10-S01-L03](../A-M10-junior-capstone/SYLLABUS.md#a-m10-s01-l03) — завершён предыдущий обязательный блок; при пробеле вернуть J0.
+- Prerequisites: [A-M10-S01-L03](../A-M10-junior-capstone/SYLLABUS.md#a-m10-s01-l03) — проверка обязательных J0 перед B; [A-M08-S02-L06](../A-M08-kubernetes/SYLLABUS.md#a-m08-s02-l06) — Deployment/Service, ресурсы, PVC и диагностика.
+- Версию Helm и документации выбирать перед lab: прочитанная Values Files ещё не обновлена для Helm 4; совместимость команд не проверена.
 - Граница глубины: Без production multi-tenancy и разработки сетевых/storage плагинов.
 - Бюджет: новая теория 9 ч; интервью 3 ч; самостоятельная lab 9 ч; диагностика/заметки 3 ч; всего 24 ч.
 - Самостоятельно: обязательные J0-действия и их диагностика. J1: простой пример/знакомство; M только в B. Метки уточняются у каждого урока.
@@ -28,7 +29,7 @@
 
 | ID (запланировано) | Неделя | Уровень | Тема → конкретные понятия | Т, мин | Prerequisite | Junior-вопрос / диагностическая ситуация | Источники темы |
 |---|---|---|---|---|---|---|---|
-| <a id="b-m01-s01-l01"></a>`B-M01-S01-L01` | W31 | M | ServiceAccount и RBAC; subject, role/clusterrole, binding, namespace scope, escalation | 60 | [A-M10-S01-L03](../A-M10-junior-capstone/SYLLABUS.md#a-m10-s01-l03) | Почему namespace не является полной границей безопасности? | [D31](../../resources/SOURCES.md#d31), [D27](../../resources/SOURCES.md#d27) |
+| <a id="b-m01-s01-l01"></a>`B-M01-S01-L01` | W31 | M | ServiceAccount и RBAC; subject, role/clusterrole, binding, namespace scope, escalation | 60 | [A-M10-S01-L03](../A-M10-junior-capstone/SYLLABUS.md#a-m10-s01-l03), [A-M08-S02-L06](../A-M08-kubernetes/SYLLABUS.md#a-m08-s02-l06) | Почему namespace не является полной границей безопасности? | [D31](../../resources/SOURCES.md#d31), [D27](../../resources/SOURCES.md#d27) |
 | <a id="b-m01-s01-l02"></a>`B-M01-S01-L02` | W31 | M | Ресурсные ограничения; requests/limits, quota, scheduling, eviction, noisy neighbor | 60 | [B-M01-S01-L01](../B-M01-kubernetes-helm/SYLLABUS.md#b-m01-s01-l01) | Почему корректный limit не гарантирует размещение Pod? | [D31](../../resources/SOURCES.md#d31), [D51](../../resources/SOURCES.md#d51) |
 | <a id="b-m01-s01-l03"></a>`B-M01-S01-L03` | W31 | M | Сеть глубже; CNI overview, network policy, DNS path, ingress boundary | 60 | [B-M01-S01-L02](../B-M01-kubernetes-helm/SYLLABUS.md#b-m01-s01-l02) | Почему NetworkPolicy зависит от реализации сети? | [D27](../../resources/SOURCES.md#d27), [D29](../../resources/SOURCES.md#d29) |
 | <a id="b-m01-s01-l04"></a>`B-M01-S01-L04` | W32 | M | Storage и CSI overview; PV/PVC lifecycle, access mode, storage class, reclaim, CSI role | 60 | [B-M01-S01-L03](../B-M01-kubernetes-helm/SYLLABUS.md#b-m01-s01-l03) | Почему удаление PVC может быть опаснее удаления Pod? | [D49](../../resources/SOURCES.md#d49), [D51](../../resources/SOURCES.md#d51) |

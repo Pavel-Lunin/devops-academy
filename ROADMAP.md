@@ -41,9 +41,10 @@
 
 ## Подготовленные материалы
 
-- Шесть полнотекстовых уроков Networking: три в A-M02-S01 и три в A-M02-S02; статус и связи с разделами находятся в [syllabus A-M02](curriculum/A-M02-networking/SYLLABUS.md). Отдельный учебный трек NET-01…NET-20 v2.0 с сохранёнными ID и новым порядком находится в [NET-ROADMAP](curriculum/01-networking/README.md); его прогресс не засчитывает формальные критерии A-M02.
+- Шесть полнотекстовых уроков Networking: три в A-M02-S01 и три в A-M02-S02; статус и связи с разделами находятся в [syllabus A-M02](curriculum/A-M02-networking/SYLLABUS.md). Отдельный учебный трек NET-01…NET-20 v2.1 с сохранёнными ID и новым порядком находится в [NET-ROADMAP](curriculum/01-networking/README.md); его прогресс не засчитывает формальные критерии A-M02.
 - Две офлайн-модели labs для сетевого пути и IPv4/маршрутов; они не заменяют проверку в Linux-среде.
+- Справочный конспект A-M03-S02-L01 о процессах существует; его наличие не означает проведение занятия или подтверждённый навык.
 - Восемь подробно оформленных вопросов с критериями для A-M02-S03; остальные банки отражают программу разделов.
 - Итоговые аудиты и проверки материалов перечислены в [индексе документации](docs/README.md).
 
-Навигация: [все ID и модули](curriculum/INDEX.md) · [NET-ROADMAP v2.0](curriculum/01-networking/README.md) · [сравнение исходников](docs/source-roadmap-comparison.md) · [источники](resources/SOURCES.md) · [прогресс](PROGRESS.md) · [аудит](docs/curriculum-review.md).
+Навигация: [все ID, модули и граф знаний](curriculum/INDEX.md) · [NET-ROADMAP](curriculum/01-networking/README.md) · [сравнение исходников](docs/source-roadmap-comparison.md) · [источники](resources/SOURCES.md) · [прогресс](PROGRESS.md) · [аудит](docs/curriculum-review.md).

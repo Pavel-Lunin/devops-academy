@@ -4,7 +4,7 @@
 
 - Ступень: A; недели 30–30; глубина тем: J0.
 - Цель: Самостоятельно принять, диагностировать и восстановить ранее построенный стенд.
-- Prerequisites: [A-M09-S01-L06](../A-M09-cloud-iac/SYLLABUS.md#a-m09-s01-l06) — завершён предыдущий обязательный блок; при пробеле вернуть J0.
+- Prerequisites: [A-M09-S01-L06](../A-M09-cloud-iac/SYLLABUS.md#a-m09-s01-l06) — все предусмотренные блоки A перед итоговой проверкой; [A-M04-S02-L03](../A-M04-containers-app/SYLLABUS.md#a-m04-s02-l03) — API/данные и проверенный restore; [A-M06-S02-L03](../A-M06-cicd/SYLLABUS.md#a-m06-s02-l03) — артефакт, выпуск/возврат и права.
 - Граница глубины: Не строить всю инфраструктуру с нуля за одну неделю; грейд не гарантирован.
 - Бюджет: новая теория 3 ч; интервью 1 ч; самостоятельная lab 3 ч; диагностика/заметки 1 ч; всего 8 ч.
 - Самостоятельно: обязательные J0-действия и их диагностика. J1: простой пример/знакомство; M только в B. Метки уточняются у каждого урока.
@@ -27,7 +27,7 @@
 
 | ID (запланировано) | Неделя | Уровень | Тема → конкретные понятия | Т, мин | Prerequisite | Junior-вопрос / диагностическая ситуация | Источники темы |
 |---|---|---|---|---|---|---|---|
-| <a id="a-m10-s01-l01"></a>`A-M10-S01-L01` | W30 | J0 | Приёмка сервиса; acceptance criteria, evidence chain, scope, readiness versus user result | 60 | [A-M09-S01-L06](../A-M09-cloud-iac/SYLLABUS.md#a-m09-s01-l06) | Почему зелёные проверки не закрывают любой пользовательский сценарий? | [D16](../../resources/SOURCES.md#d16), [D15](../../resources/SOURCES.md#d15) |
+| <a id="a-m10-s01-l01"></a>`A-M10-S01-L01` | W30 | J0 | Приёмка сервиса; acceptance criteria, evidence chain, scope, readiness versus user result | 60 | [A-M09-S01-L06](../A-M09-cloud-iac/SYLLABUS.md#a-m09-s01-l06), [A-M04-S02-L03](../A-M04-containers-app/SYLLABUS.md#a-m04-s02-l03), [A-M06-S02-L03](../A-M06-cicd/SYLLABUS.md#a-m06-s02-l03) | Почему зелёные проверки не закрывают любой пользовательский сценарий? | [D16](../../resources/SOURCES.md#d16), [D15](../../resources/SOURCES.md#d15) |
 | <a id="a-m10-s01-l02"></a>`A-M10-S01-L02` | W30 | J0 | Инцидент и коммуникация; impact, timeline, hypothesis, recovery, concise handoff | 60 | [A-M10-S01-L01](../A-M10-junior-capstone/SYLLABUS.md#a-m10-s01-l01) | Какие сведения нужны для передачи инцидента без догадок? | [D16](../../resources/SOURCES.md#d16), [D15](../../resources/SOURCES.md#d15) |
 | <a id="a-m10-s01-l03"></a>`A-M10-S01-L03` | W30 | J0 | Самооценка и границы; observed skill, assistance, unknowns, repeat plan, escalation | 60 | [A-M10-S01-L02](../A-M10-junior-capstone/SYLLABUS.md#a-m10-s01-l02) | Как честно описать локальный опыт на Junior-интервью? | [D16](../../resources/SOURCES.md#d16), [D15](../../resources/SOURCES.md#d15) |
 

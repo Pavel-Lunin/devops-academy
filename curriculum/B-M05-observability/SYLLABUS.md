@@ -4,7 +4,7 @@
 
 - Ступень: B; недели 41–42; глубина тем: M.
 - Цель: Связать метрики/логи/trace с пользовательским SLI и качеством сигнала.
-- Prerequisites: [B-M04-S01-L06](../B-M04-secrets-supply-chain/SYLLABUS.md#b-m04-s01-l06) — завершён предыдущий обязательный блок; при пробеле вернуть J0.
+- Prerequisites: [A-M05-S01-L06](../A-M05-monitoring/SYLLABUS.md#a-m05-s01-l06) — metrics/logs, PromQL и alert basics; [A-M08-S02-L05](../A-M08-kubernetes/SYLLABUS.md#a-m08-s02-l05) — Kubernetes/API диагностика.
 - Граница глубины: Без обещаний SLA и тяжёлой observability-платформы.
 - Бюджет: новая теория 6 ч; интервью 2 ч; самостоятельная lab 6 ч; диагностика/заметки 2 ч; всего 16 ч.
 - Самостоятельно: обязательные J0-действия и их диагностика. J1: простой пример/знакомство; M только в B. Метки уточняются у каждого урока.
@@ -27,7 +27,7 @@
 
 | ID (запланировано) | Неделя | Уровень | Тема → конкретные понятия | Т, мин | Prerequisite | Junior-вопрос / диагностическая ситуация | Источники темы |
 |---|---|---|---|---|---|---|---|
-| <a id="b-m05-s01-l01"></a>`B-M05-S01-L01` | W41 | M | Логи в Loki; collection, labels, query, retention, cardinality, safe fields | 60 | [B-M04-S01-L06](../B-M04-secrets-supply-chain/SYLLABUS.md#b-m04-s01-l06) | Почему request_id удобнее в содержимом, чем в высококардинальном label? | [D42](../../resources/SOURCES.md#d42), [D19](../../resources/SOURCES.md#d19) |
+| <a id="b-m05-s01-l01"></a>`B-M05-S01-L01` | W41 | M | Логи в Loki; collection, labels, query, retention, cardinality, safe fields | 60 | [A-M05-S01-L06](../A-M05-monitoring/SYLLABUS.md#a-m05-s01-l06), [A-M08-S02-L05](../A-M08-kubernetes/SYLLABUS.md#a-m08-s02-l05) | Почему request_id удобнее в содержимом, чем в высококардинальном label? | [D42](../../resources/SOURCES.md#d42), [D19](../../resources/SOURCES.md#d19) |
 | <a id="b-m05-s01-l02"></a>`B-M05-S01-L02` | W41 | M | OpenTelemetry обзор; metric/log/span/trace, context, correlation, sampling, overhead | 60 | [B-M05-S01-L01](../B-M05-observability/SYLLABUS.md#b-m05-s01-l01) | Почему один trace не описывает частоту проблемы? | [D41](../../resources/SOURCES.md#d41), [D43](../../resources/SOURCES.md#d43) |
 | <a id="b-m05-s01-l03"></a>`B-M05-S01-L03` | W41 | M | Диагностика Kubernetes/API; scrape/discovery, workload labels, dashboard scope, correlation | 60 | [B-M05-S01-L02](../B-M05-observability/SYLLABUS.md#b-m05-s01-l02) | Как связать рост latency с конкретным вариантом API? | [D41](../../resources/SOURCES.md#d41), [D43](../../resources/SOURCES.md#d43) |
 | <a id="b-m05-s01-l04"></a>`B-M05-S01-L04` | W42 | M | Пользовательский SLI; good/total, availability, latency distribution, observation window | 60 | [B-M05-S01-L03](../B-M05-observability/SYLLABUS.md#b-m05-s01-l03) | Почему средняя latency может скрывать плохой опыт части запросов? | [D41](../../resources/SOURCES.md#d41), [D43](../../resources/SOURCES.md#d43) |
