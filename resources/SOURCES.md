@@ -210,3 +210,12 @@
 
 <a id="d60"></a>
 Дополнительно: [RFC 768](https://www.rfc-editor.org/rfc/rfc768), Introduction, Format, Fields и User Interface: `VERIFIED_ARTICLE`, 12.12.2026; UDP-порты и отсутствие гарантии доставки/защиты от дубликатов, не инструкция полноценной практики. [RFC 3596 §§2.1–2.3](https://www.rfc-editor.org/rfc/rfc3596), `VERIFIED_ARTICLE`, 12.12.2026: AAAA хранит IPv6-адрес, транспорт DNS-запроса может быть IPv4 или IPv6.
+
+<a id="net-14-fin-rst-audit"></a>
+## Дополнение NET-14: FIN и RST — 2026-12-18
+
+Страница и опубликованная транскрипция [Network Education: TCP](https://networkeducation.ru/video/view/cisco-icnd1-3-0/tcp/) проверены. Краткое описание перечисляет FIN/RST, но доступная транскрипция не даёт достаточного объяснения одностороннего завершения, сброса существующего соединения и отказа до handshake; точные подходящие таймкоды не подтверждены. Не объявлять уже назначенные фрагменты достаточными для этих тем и не придумывать новые интервалы. Использовать адаптированное объяснение в [конспекте NET-14](../curriculum/01-networking/notes/NET-14.md); не считать RFC обязательным чтением ученика.
+
+Техническая сверка наставника: [RFC 9293](https://datatracker.ietf.org/doc/html/rfc9293), §3.5.3 Reset Processing, §3.6/§3.6.1 Normal Close и Half-Closed Connections, §3.10.7.1 CLOSED State; прочитано 18.12.2026. Сегмент не-RST в состоянии CLOSED вызывает ответный reset; при SYN без ACK стандартная форма — RST+ACK. FIN завершает направление передачи и может оставить обратное направление открытым. ACK подтверждает приём TCP, а не обработку приложением. Это проверка содержания преподавателем, не задание ученику изучать RFC.
+
+Дополнительно проверена [Debian `ss(8)`](https://manpages.debian.org/bookworm/iproute2/ss.8.en.html), секции `FILTER`, `STATE-FILTER` и `USAGE EXAMPLES`; команда `ss -nt state established` подходит для проверки состояния ESTABLISHED. Прочитано 18.12.2026; это справка наставника для оставшейся лабораторной.
