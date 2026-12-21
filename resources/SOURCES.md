@@ -219,3 +219,12 @@
 Техническая сверка наставника: [RFC 9293](https://datatracker.ietf.org/doc/html/rfc9293), §3.5.3 Reset Processing, §3.6/§3.6.1 Normal Close и Half-Closed Connections, §3.10.7.1 CLOSED State; прочитано 18.12.2026. Сегмент не-RST в состоянии CLOSED вызывает ответный reset; при SYN без ACK стандартная форма — RST+ACK. FIN завершает направление передачи и может оставить обратное направление открытым. ACK подтверждает приём TCP, а не обработку приложением. Это проверка содержания преподавателем, не задание ученику изучать RFC.
 
 Дополнительно проверена [Debian `ss(8)`](https://manpages.debian.org/bookworm/iproute2/ss.8.en.html), секции `FILTER`, `STATE-FILTER` и `USAGE EXAMPLES`; команда `ss -nt state established` подходит для проверки состояния ESTABLISHED. Прочитано 18.12.2026; это справка наставника для оставшейся лабораторной.
+
+## NET-14: инструменты и UDP-практика — 2026-12-21
+
+| Назначение | Источник и проверенный объём | Статус и ограничение |
+|---|---|---|
+| Netcat Traditional для UDP loopback | [Debian package `netcat-traditional`](https://packages.debian.org/stable/net/netcat-traditional), версия 1.10-50; [manpage `nc.traditional(1)`](https://manpages.debian.org/testing/netcat-traditional/nc.traditional.1.en.html), ключи `-u`, `-l`, `-p`, `-s`, `-n`, `-w` | Синтаксис команд в [UDP-практике](../labs/NET-14-udp/README.md) соответствует описанию Traditional. В доступной среде установлен macOS/OpenBSD-вариант, Debian VM недоступна, Docker daemon не запущен; runtime-проверка UDP-команд именно с v1.10-50 не выполнена. Не объявлять её выполненной. |
+| Wireshark | [Wireshark User’s Guide](https://www.wireshark.org/docs/wsug_html/), packet list/details/bytes и анализ файлов захвата | Рекомендуется как следующий уровень просмотра сохранённого pcap; не исправляет неверную точку захвата и не заменяет проверку гипотезы. |
+| TShark | [Официальная manpage TShark](https://www.wireshark.org/docs/man-pages/tshark), чтение захвата и вывод декодированных пакетов | CLI-анализатор и альтернатива графическому интерфейсу для уже захваченного трафика. Версия установки в среде ученика не проверялась. |
+| MTR | [Debian `mtr(8)`](https://manpages.debian.org/bookworm/mtr-tiny/mtr.8.en.html), описание и report/count options | Объединяет наблюдения ping/traceroute по пути; ответы промежуточных узлов и потери ICMP-проб не доказывают потерю прикладного TCP-трафика. Версия установки в среде ученика не проверялась. |
